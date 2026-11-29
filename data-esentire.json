@@ -1,7 +1,497 @@
 {
-  "updated": "2026-11-28T19:54:34.761581Z",
-  "total": 4319,
+  "updated": "2026-11-29T01:03:07.499348Z",
+  "total": 4347,
   "items": [
+    {
+      "key": "INC-27659",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27659"
+    },
+    {
+      "key": "INC-27658",
+      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
+      "status": "To Do",
+      "assignee": "Unassigned",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27658"
+    },
+    {
+      "key": "INC-27657",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76572",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27657"
+    },
+    {
+      "key": "INC-27656",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27656"
+    },
+    {
+      "key": "INC-27655",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #12764",
+      "status": "Closed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27655"
+    },
+    {
+      "key": "INC-27654",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76571",
+      "status": "Closed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27654"
+    },
+    {
+      "key": "INC-27653",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "In Progress",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27653"
+    },
+    {
+      "key": "INC-27652",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76570",
+      "status": "Completed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27652"
+    },
+    {
+      "key": "INC-27651",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76570",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27651"
+    },
+    {
+      "key": "INC-27650",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27650"
+    },
+    {
+      "key": "INC-27649",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "Completed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27649"
+    },
+    {
+      "key": "INC-27648",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76569",
+      "status": "Completed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27648"
+    },
+    {
+      "key": "INC-27647",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "To Do",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27647"
+    },
+    {
+      "key": "INC-27646",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27646"
+    },
+    {
+      "key": "INC-27645",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76569",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27645"
+    },
+    {
+      "key": "INC-27644",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27644"
+    },
+    {
+      "key": "INC-27643",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "To Do",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27643"
+    },
+    {
+      "key": "INC-27642",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27642"
+    },
+    {
+      "key": "INC-27641",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27641"
+    },
+    {
+      "key": "INC-27640",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76568",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27640"
+    },
+    {
+      "key": "INC-27639",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Actioned",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27639"
+    },
+    {
+      "key": "INC-27638",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27638"
+    },
+    {
+      "key": "INC-27637",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27637"
+    },
+    {
+      "key": "INC-27636",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #12763",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27636"
+    },
+    {
+      "key": "INC-27635",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76567",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27635"
+    },
+    {
+      "key": "INC-27634",
+      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76566",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27634"
+    },
+    {
+      "key": "INC-27633",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27633"
+    },
+    {
+      "key": "INC-27632",
+      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
+      "status": "To Do",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27632"
+    },
+    {
+      "key": "INC-27631",
+      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
+      "status": "Actioned",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27631"
+    },
+    {
+      "key": "INC-27630",
+      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27630"
+    },
+    {
+      "key": "INC-27629",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "In Progress",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "url": "https://cube001.atlassian.net/browse/INC-27629"
+    },
+    {
+      "key": "INC-27628",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27628"
+    },
+    {
+      "key": "INC-27627",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27627"
+    },
+    {
+      "key": "INC-27626",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27626"
+    },
+    {
+      "key": "INC-27625",
+      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27625"
+    },
+    {
+      "key": "INC-27624",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27624"
+    },
+    {
+      "key": "INC-27623",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27623"
+    },
+    {
+      "key": "INC-27622",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27622"
+    },
+    {
+      "key": "INC-27621",
+      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27621"
+    },
+    {
+      "key": "INC-27620",
+      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://cube001.atlassian.net/browse/INC-27620"
+    },
     {
       "key": "INC-27619",
       "summary": "CRITICAL - rest-connector-topic query result is > 5.0 for 10 minutes on 'RegConnect-Prod - ASB Dead Letter (Topic)'",
@@ -1029,7 +1519,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "url": "https://cube001.atlassian.net/browse/INC-27535"
     },
     {
@@ -1041,7 +1531,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "url": "https://cube001.atlassian.net/browse/INC-27534"
     },
     {
@@ -53755,157 +54245,6 @@
       "created": "2026-10-30",
       "updated": "2026-10-30",
       "url": "https://cube001.atlassian.net/browse/INC-23309"
-    },
-    {
-      "key": "INC-23308",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D4] Functions - Deployment unavailable",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23308"
-    },
-    {
-      "key": "INC-23307",
-      "summary": "[critical] CUBEPROD2APP02 - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23307"
-    },
-    {
-      "key": "INC-23306",
-      "summary": "[critical] CUBEPROD2APP02 - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23306"
-    },
-    {
-      "key": "INC-23305",
-      "summary": "[critical] CUBEPROD2APP02 - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23305"
-    },
-    {
-      "key": "INC-23304",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23304"
-    },
-    {
-      "key": "INC-23303",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D4] Functions - Deployment unavailable",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23303"
-    },
-    {
-      "key": "INC-23302",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-30",
-      "updated": "2026-10-30",
-      "url": "https://cube001.atlassian.net/browse/INC-23302"
-    },
-    {
-      "key": "INC-23301",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D4] Functions - Deployment unavailable",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-29",
-      "updated": "2026-10-29",
-      "url": "https://cube001.atlassian.net/browse/INC-23301"
-    },
-    {
-      "key": "INC-23300",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D4] Functions - Deployment unavailable",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-29",
-      "updated": "2026-10-29",
-      "url": "https://cube001.atlassian.net/browse/INC-23300"
-    },
-    {
-      "key": "INC-23299",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D4] Functions - Deployment unavailable",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-29",
-      "updated": "2026-10-29",
-      "url": "https://cube001.atlassian.net/browse/INC-23299"
-    },
-    {
-      "key": "INC-23298",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D3] Functions - Pod not ready",
-      "status": "Completed",
-      "assignee": "Gokulakrishnan Palanisamy",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "newrelic"
-      ],
-      "created": "2026-10-29",
-      "updated": "2026-11-06",
-      "url": "https://cube001.atlassian.net/browse/INC-23298"
-    },
-    {
-      "key": "INC-23297",
-      "summary": "\ud83d\udea8 CRITICAL | PROD | [D3] Functions - Pod not ready",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-10-29",
-      "updated": "2026-10-29",
-      "url": "https://cube001.atlassian.net/browse/INC-23297"
     }
   ]
 }
