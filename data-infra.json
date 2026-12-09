@@ -1,15 +1,35 @@
 {
-  "updated": "2026-12-09T02:14:25.669321Z",
+  "updated": "2026-12-09T15:03:10.031962Z",
   "total": 38,
   "jiraUrl": "https://cube001.atlassian.net/jira/plans/7/scenarios/7/timeline?vid=315",
   "items": [
+    {
+      "key": "CPN-989",
+      "summary": "Acin migration to CUBE Azure",
+      "status": "Planning",
+      "assignee": "Alistair McPherson",
+      "duedate": "",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "Infra",
+        "Infratbd",
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-989",
+      "panels": [
+        {
+          "type": "info",
+          "text": "16/11/26     Review of documentation and scoping being carried out."
+        }
+      ]
+    },
     {
       "key": "CPN-676",
       "summary": "CUBE Datacenter Exit",
       "status": "Build & Test",
       "assignee": "Dan Palmer",
       "duedate": "2027-06-30",
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-09",
       "labels": [
         "infrastructure"
       ],
@@ -20,6 +40,95 @@
           "text": "The GoAnywhere VM has been migrated to Azure and connectivity is being configured. It will be brought up with a different name to the live on prem VM in order to test connectivity. New DNS entries and IP addresses are required. Communications will need to be sent to clients to inform them of the new details. The DR Password State VM has been switched to Azure and a failover test is to be carried out. Migration of the TeamCity build servers commenced 06/11. Legacy Enterprise and Content infrastructure has being shut down. The Ontology database was migrated to Azure and the backup solution for this is now in place, testing of restore is in progress. New VMs for Domain Controllers have been created, these are being set up with required software and firewalls rules created. Non-Prod jump boxes have been recreated and required software can be installed. The revised target to have them available for use is 20/11. Scoping and design work for Cloudflare connectors is progressing. Dataedo solution may be moved to a SaaS solution in Jan '27. Need to confirm with Sean Taylor. Azure hybrid extractor solution is being built, this will replace the CUBEPOCSCR cluster."
         }
       ]
+    },
+    {
+      "key": "CPN-930",
+      "summary": "Cabot - Sunset of Documentum",
+      "status": "Scoping",
+      "assignee": "Sean Kelaart",
+      "duedate": "2027-03-01",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-930",
+      "panels": [
+        {
+          "type": "info",
+          "text": "SOW being reviewed by Cabot Extract data from Test and STG has been provided"
+        }
+      ]
+    },
+    {
+      "key": "CPN-826",
+      "summary": "SJP - Sunset of Documentum, xPression & Transform stack",
+      "status": "Planning",
+      "assignee": "Agnieszka Gorniak",
+      "duedate": "2027-03-30",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "infrastructure",
+        "sjp",
+        "sjp_exit"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-826",
+      "panels": [
+        {
+          "type": "info",
+          "text": "A series of workshops has been completed with OT and SJP. Additional requested information covering xPression, Transform, and Documentum has also been provided. As an outcome of these workshops, OT delivered the design documentation last Thursday, which is scheduled to be reviewed with SJP this week."
+        }
+      ]
+    },
+    {
+      "key": "CPN-1719",
+      "summary": "Migrate CUBEFSCD01",
+      "status": "Build & Test",
+      "assignee": "Dan Palmer",
+      "duedate": "2026-10-23",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "dc-exit",
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-1719",
+      "panels": []
+    },
+    {
+      "key": "CPN-2277",
+      "summary": "CMAP - SMBC - Phase 1",
+      "status": "Build & Test",
+      "assignee": "Shwetha Shantharam",
+      "duedate": "2026-11-03",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "Consumer",
+        "Content",
+        "consumer",
+        "content",
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2277",
+      "panels": [
+        {
+          "type": "info",
+          "text": "Status 26/11:  Not on track. Risk for December UAT"
+        }
+      ]
+    },
+    {
+      "key": "CPN-2256",
+      "summary": " INTEL & ODEN BCP ",
+      "status": "Planning",
+      "assignee": "Helen O'Shea",
+      "duedate": "",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "InfoSec",
+        "infosec",
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2256",
+      "panels": []
     },
     {
       "key": "CPN-1369",
@@ -43,46 +152,6 @@
       ]
     },
     {
-      "key": "CPN-2277",
-      "summary": "CMAP - SMBC - Phase 1",
-      "status": "Build & Test",
-      "assignee": "Shwetha Shantharam",
-      "duedate": "2026-11-03",
-      "reviewed": "2026-12-08",
-      "labels": [
-        "Consumer",
-        "Content",
-        "consumer",
-        "content",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2277",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11:  Not on track. Risk for December UAT"
-        }
-      ]
-    },
-    {
-      "key": "CPN-930",
-      "summary": "Cabot - Sunset of Documentum",
-      "status": "Scoping",
-      "assignee": "Sean Kelaart",
-      "duedate": "2027-03-01",
-      "reviewed": "2026-12-07",
-      "labels": [
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-930",
-      "panels": [
-        {
-          "type": "info",
-          "text": "SOW being reviewed by Cabot Extract data from Test and STG has been provided"
-        }
-      ]
-    },
-    {
       "key": "CPN-1131",
       "summary": "Non-FSI Sunset Activities ",
       "status": "Scoping",
@@ -97,26 +166,6 @@
         {
           "type": "info",
           "text": "11/06/2026 Spreadsheet now shows colour coding for date of action or date to be actioned Customers identified as Inform Now have been notified. A few more are due now but next batch aren\u2019t due until July"
-        }
-      ]
-    },
-    {
-      "key": "CPN-826",
-      "summary": "SJP - Sunset of Documentum, xPression & Transform stack",
-      "status": "Planning",
-      "assignee": "Agnieszka Gorniak",
-      "duedate": "2027-03-30",
-      "reviewed": "2026-12-07",
-      "labels": [
-        "infrastructure",
-        "sjp",
-        "sjp_exit"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-826",
-      "panels": [
-        {
-          "type": "info",
-          "text": "A series of workshops has been completed with OT and SJP. Additional requested information covering xPression, Transform, and Documentum has also been provided. As an outcome of these workshops, OT delivered the design documentation last Thursday, which is scheduled to be reviewed with SJP this week."
         }
       ]
     },
@@ -198,20 +247,6 @@
         "optimisation"
       ],
       "url": "https://cube001.atlassian.net/browse/CPN-2128",
-      "panels": []
-    },
-    {
-      "key": "CPN-1719",
-      "summary": "Migrate CUBEFSCD01",
-      "status": "Build & Test",
-      "assignee": "Dan Palmer",
-      "duedate": "2026-10-23",
-      "reviewed": "2026-12-01",
-      "labels": [
-        "dc-exit",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-1719",
       "panels": []
     },
     {
@@ -316,26 +351,6 @@
         {
           "type": "info",
           "text": "16/11/26 All CUBE repos have been migrated to GHE and pipelines relinked to use GHE. Kodex and 4CRisk migrations have been completed. Remaining Acin repos need pre migration work to be completed so they can be migrated sucesfully. The Golden Pipeline and AI Skills have been created and documented. Self migration model has been adopted with the engineering teams to migrate pipelines themselves with support from the team. Blocking of Critical, High and Medium security vulnerabilities has been enabled. Blocking of Low is scheduled for 25/11."
-        }
-      ]
-    },
-    {
-      "key": "CPN-989",
-      "summary": "Acin migration to CUBE Azure",
-      "status": "Planning",
-      "assignee": "Alistair McPherson",
-      "duedate": "",
-      "reviewed": "2026-11-16",
-      "labels": [
-        "Infra",
-        "Infratbd",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-989",
-      "panels": [
-        {
-          "type": "info",
-          "text": "16/11/26     Review of documentation and scoping being carried out."
         }
       ]
     },
@@ -519,21 +534,6 @@
           "text": "Legacy assets wipe & disposal process  [ Open ]  Decision was made to wipe the devices using ShredOS.  Call scheduled for tomorrow with Stefan to define the next steps"
         }
       ]
-    },
-    {
-      "key": "CPN-2256",
-      "summary": " INTEL & ODEN BCP ",
-      "status": "Planning",
-      "assignee": "Helen O'Shea",
-      "duedate": "",
-      "reviewed": "2026-11-09",
-      "labels": [
-        "InfoSec",
-        "infosec",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2256",
-      "panels": []
     },
     {
       "key": "CPN-1713",
