@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T05:39:29.776537Z",
-  "total": 33,
+  "updated": "2026-12-10T21:22:31.110444Z",
+  "total": 31,
   "jiraUrl": "https://cube001.atlassian.net/jira/plans/7/scenarios/7/timeline?vid=183",
   "items": [
     {
@@ -9,7 +9,7 @@
       "status": "Build & Test",
       "assignee": "Jeremy Noble",
       "duedate": "",
-      "reviewed": "2026-12-09",
+      "reviewed": "2026-12-10",
       "labels": [
         "Consumer",
         "consumer"
@@ -23,7 +23,7 @@
       "status": "Build & Test",
       "assignee": "Shwetha Shantharam",
       "duedate": "2026-11-03",
-      "reviewed": "2026-12-09",
+      "reviewed": "2026-12-10",
       "labels": [
         "Consumer",
         "Content",
@@ -35,7 +35,119 @@
       "panels": [
         {
           "type": "info",
-          "text": "Status 26/11:  Not on track. Risk for December UAT"
+          "text": "Status 10/12:  Not on track for previous Dec target date. Now targeting 15 Jan"
+        }
+      ]
+    },
+    {
+      "key": "CPN-2301",
+      "summary": "CMAP - SMBC - Phase 2",
+      "status": "Planning",
+      "assignee": "Shwetha Shantharam",
+      "duedate": "",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "Consumer",
+        "Content",
+        "consumer",
+        "content"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2301",
+      "panels": []
+    },
+    {
+      "key": "CPN-610",
+      "summary": "GitHub Migration",
+      "status": "Build & Test",
+      "assignee": "Alistair McPherson",
+      "duedate": "2026-11-30",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "consumer",
+        "content",
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-610",
+      "panels": [
+        {
+          "type": "info",
+          "text": "16/11/26 All CUBE repos have been migrated to GHE and pipelines relinked to use GHE. Kodex and 4CRisk migrations have been completed. Remaining Acin repos need pre migration work to be completed so they can be migrated sucesfully. The Golden Pipeline and AI Skills have been created and documented. Self migration model has been adopted with the engineering teams to migrate pipelines themselves with support from the team. Blocking of Critical, High and Medium security vulnerabilities has been enabled. Blocking of Low is scheduled for 25/11."
+        }
+      ]
+    },
+    {
+      "key": "CPN-2428",
+      "summary": "RegPlatform - Obligations POST MVP",
+      "status": "Build & Test",
+      "assignee": "Julien Temim",
+      "duedate": "",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "Consumer",
+        "consumer"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2428",
+      "panels": [
+        {
+          "type": "info",
+          "text": "Status 10/12 : Hardening of the solution continues focused on building out the core functionalities"
+        }
+      ]
+    },
+    {
+      "key": "CPN-692",
+      "summary": "RegPlatform - Records Management Module",
+      "status": "Operational Readiness",
+      "assignee": "Beth Denham",
+      "duedate": "2026-11-26",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "Consumer",
+        "consumer"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-692",
+      "panels": [
+        {
+          "type": "info",
+          "text": "Status 26/11:  This is scheduled to hit UAT on 26th of November - extended from the 13th because of data migration support needed from other teams"
+        }
+      ]
+    },
+    {
+      "key": "CPN-1795",
+      "summary": "RegPlatform - Audit Capability",
+      "status": "Build & Test",
+      "assignee": "Beth Denham",
+      "duedate": "2026-12-31",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "Consumer",
+        "consumer"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-1795",
+      "panels": [
+        {
+          "type": "info",
+          "text": "Status 26/11:  Awaiting the data migration to be completed to enable this in UAT - we're waiting on cloud/infra/devops to approve various pipelines so we can complete this. \u00a0The module will be visible but the data is not there yet"
+        }
+      ]
+    },
+    {
+      "key": "CPN-2272",
+      "summary": "Connectors - AI Content Pack [Watson X]",
+      "status": "Build & Test",
+      "assignee": "Ian Shaw",
+      "duedate": "",
+      "reviewed": "2026-12-10",
+      "labels": [
+        "Consumer",
+        "consumer"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2272",
+      "panels": [
+        {
+          "type": "info",
+          "text": "Status 10/12:  Initial load complete, regular sync in progress, moving slower than expected"
         }
       ]
     },
@@ -68,43 +180,6 @@
       "panels": []
     },
     {
-      "key": "CPN-2301",
-      "summary": "CMAP - SMBC - Phase 2",
-      "status": "Planning",
-      "assignee": "Shwetha Shantharam",
-      "duedate": "",
-      "reviewed": "2026-12-07",
-      "labels": [
-        "Consumer",
-        "Content",
-        "consumer",
-        "content"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2301",
-      "panels": []
-    },
-    {
-      "key": "CPN-1124",
-      "summary": "RegPlatform - Obligations MVP",
-      "status": "Launch",
-      "assignee": "Julien Temim",
-      "duedate": "",
-      "reviewed": "2026-12-04",
-      "labels": [
-        "Consumer",
-        "D&AI",
-        "consumer",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-1124",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11:  Released"
-        }
-      ]
-    },
-    {
       "key": "CPN-2216",
       "summary": "OpRisk - Maintenance Q4 2026",
       "status": "Build & Test",
@@ -117,82 +192,6 @@
       ],
       "url": "https://cube001.atlassian.net/browse/CPN-2216",
       "panels": []
-    },
-    {
-      "key": "CPN-1795",
-      "summary": "RegPlatform - Audit Capability",
-      "status": "Build & Test",
-      "assignee": "Beth Denham",
-      "duedate": "2026-12-31",
-      "reviewed": "2026-11-26",
-      "labels": [
-        "Consumer",
-        "consumer"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-1795",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11:  Awaiting the data migration to be completed to enable this in UAT - we're waiting on cloud/infra/devops to approve various pipelines so we can complete this. \u00a0The module will be visible but the data is not there yet"
-        }
-      ]
-    },
-    {
-      "key": "CPN-2428",
-      "summary": "RegPlatform - Obligations POST MVP",
-      "status": "Build & Test",
-      "assignee": "Julien Temim",
-      "duedate": "",
-      "reviewed": "2026-11-26",
-      "labels": [
-        "Consumer",
-        "consumer"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2428",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11 : Hardening of the solution continues focused on building out the core functionalities"
-        }
-      ]
-    },
-    {
-      "key": "CPN-692",
-      "summary": "RegPlatform - Records Management Module",
-      "status": "Build & Test",
-      "assignee": "Beth Denham",
-      "duedate": "2026-11-26",
-      "reviewed": "2026-11-26",
-      "labels": [
-        "Consumer",
-        "consumer"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-692",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11:  This is scheduled to hit UAT on 26th of November - extended from the 13th because of data migration support needed from other teams"
-        }
-      ]
-    },
-    {
-      "key": "CPN-2271",
-      "summary": "Connectors - RegTrack Reseller Migration",
-      "status": "Operational Readiness",
-      "assignee": "Ian Shaw",
-      "duedate": "",
-      "reviewed": "2026-11-26",
-      "labels": [
-        "Consumer",
-        "consumer"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2271",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 06/11:  Operationally ready awaiting PROD release"
-        }
-      ]
     },
     {
       "key": "CPN-2275",
@@ -210,45 +209,6 @@
         {
           "type": "info",
           "text": "Status 26/11:  Dropping from Q4 commitments due to performance issues taking priority"
-        }
-      ]
-    },
-    {
-      "key": "CPN-2272",
-      "summary": "Connectors - AI Content Pack [Watson X]",
-      "status": "Build & Test",
-      "assignee": "Ian Shaw",
-      "duedate": "",
-      "reviewed": "2026-11-26",
-      "labels": [
-        "Consumer",
-        "consumer"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2272",
-      "panels": [
-        {
-          "type": "info",
-          "text": "Status 26/11:  Initial load complete, regular sync in progress, moving slower than expected"
-        }
-      ]
-    },
-    {
-      "key": "CPN-610",
-      "summary": "GitHub Migration",
-      "status": "Build & Test",
-      "assignee": "Alistair McPherson",
-      "duedate": "2026-11-30",
-      "reviewed": "2026-11-16",
-      "labels": [
-        "consumer",
-        "content",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-610",
-      "panels": [
-        {
-          "type": "info",
-          "text": "16/11/26 All CUBE repos have been migrated to GHE and pipelines relinked to use GHE. Kodex and 4CRisk migrations have been completed. Remaining Acin repos need pre migration work to be completed so they can be migrated sucesfully. The Golden Pipeline and AI Skills have been created and documented. Self migration model has been adopted with the engineering teams to migrate pipelines themselves with support from the team. Blocking of Critical, High and Medium security vulnerabilities has been enabled. Blocking of Low is scheduled for 25/11."
         }
       ]
     },
