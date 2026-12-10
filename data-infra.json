@@ -1,25 +1,37 @@
 {
-  "updated": "2026-12-09T15:03:10.031962Z",
+  "updated": "2026-12-10T05:39:31.032996Z",
   "total": 38,
   "jiraUrl": "https://cube001.atlassian.net/jira/plans/7/scenarios/7/timeline?vid=315",
   "items": [
     {
-      "key": "CPN-989",
-      "summary": "Acin migration to CUBE Azure",
-      "status": "Planning",
+      "key": "CPN-2232",
+      "summary": "Platform - Administrative Tasks Q4 2026",
+      "status": "Build & Test",
+      "assignee": "Erin Jones",
+      "duedate": "",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-2232",
+      "panels": []
+    },
+    {
+      "key": "CPN-1317",
+      "summary": "Enterprise in the cloud - Phase 3",
+      "status": "Build & Test",
       "assignee": "Alistair McPherson",
       "duedate": "",
       "reviewed": "2026-12-09",
       "labels": [
-        "Infra",
-        "Infratbd",
+        "cloud",
         "infrastructure"
       ],
-      "url": "https://cube001.atlassian.net/browse/CPN-989",
+      "url": "https://cube001.atlassian.net/browse/CPN-1317",
       "panels": [
         {
           "type": "info",
-          "text": "16/11/26     Review of documentation and scoping being carried out."
+          "text": "16/11/26 Database pipelines have been completed in GitHub and tested in all environments. Compression of the large tables in Enterprise has reduced data volumes and data files have been compressed. Compression has been implemented in UAT and Production. Failover between SQL VMs and SQL MI has been tested with Book issues resolved. The failover process has been documented ready for UAT and Production failovers. Compression and data deletion need to be completed in Prep. SQL MI is being set up for UAT with UAT migration planned for either 21 or 28 Nov and Prod 5 or 12 Dec. Initial BCP/DR testing has been carried out and a format DR test is planned to take place by 20/11."
         }
       ]
     },
@@ -42,6 +54,44 @@
       ]
     },
     {
+      "key": "CPN-826",
+      "summary": "SJP - Sunset of Documentum, xPression & Transform stack",
+      "status": "Planning",
+      "assignee": "Agnieszka Gorniak",
+      "duedate": "2027-03-30",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "infrastructure",
+        "sjp",
+        "sjp_exit"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-826",
+      "panels": [
+        {
+          "type": "info",
+          "text": "A series of workshops has been completed with OT and SJP. Additional requested information covering xPression, Transform, and Documentum has also been provided. As an outcome of these workshops, OT delivered the design documentation last Thursday, which is scheduled to be reviewed with SJP this week."
+        }
+      ]
+    },
+    {
+      "key": "CPN-1131",
+      "summary": "Non-FSI Sunset Activities ",
+      "status": "Scoping",
+      "assignee": "Sean Kelaart",
+      "duedate": "",
+      "reviewed": "2026-12-09",
+      "labels": [
+        "infrastructure"
+      ],
+      "url": "https://cube001.atlassian.net/browse/CPN-1131",
+      "panels": [
+        {
+          "type": "info",
+          "text": "11/06/2026 Spreadsheet now shows colour coding for date of action or date to be actioned Customers identified as Inform Now have been notified. A few more are due now but next batch aren\u2019t due until July"
+        }
+      ]
+    },
+    {
       "key": "CPN-930",
       "summary": "Cabot - Sunset of Documentum",
       "status": "Scoping",
@@ -60,22 +110,22 @@
       ]
     },
     {
-      "key": "CPN-826",
-      "summary": "SJP - Sunset of Documentum, xPression & Transform stack",
+      "key": "CPN-989",
+      "summary": "Acin migration to CUBE Azure",
       "status": "Planning",
-      "assignee": "Agnieszka Gorniak",
-      "duedate": "2027-03-30",
+      "assignee": "Alistair McPherson",
+      "duedate": "",
       "reviewed": "2026-12-09",
       "labels": [
-        "infrastructure",
-        "sjp",
-        "sjp_exit"
+        "Infra",
+        "Infratbd",
+        "infrastructure"
       ],
-      "url": "https://cube001.atlassian.net/browse/CPN-826",
+      "url": "https://cube001.atlassian.net/browse/CPN-989",
       "panels": [
         {
           "type": "info",
-          "text": "A series of workshops has been completed with OT and SJP. Additional requested information covering xPression, Transform, and Documentum has also been provided. As an outcome of these workshops, OT delivered the design documentation last Thursday, which is scheduled to be reviewed with SJP this week."
+          "text": "16/11/26     Review of documentation and scoping being carried out."
         }
       ]
     },
@@ -152,24 +202,6 @@
       ]
     },
     {
-      "key": "CPN-1131",
-      "summary": "Non-FSI Sunset Activities ",
-      "status": "Scoping",
-      "assignee": "Sean Kelaart",
-      "duedate": "",
-      "reviewed": "2026-12-07",
-      "labels": [
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-1131",
-      "panels": [
-        {
-          "type": "info",
-          "text": "11/06/2026 Spreadsheet now shows colour coding for date of action or date to be actioned Customers identified as Inform Now have been notified. A few more are due now but next batch aren\u2019t due until July"
-        }
-      ]
-    },
-    {
       "key": "CPN-2231",
       "summary": "Platform  - Urgent Support Q4 2026",
       "status": "Build & Test",
@@ -180,19 +212,6 @@
         "infrastructure"
       ],
       "url": "https://cube001.atlassian.net/browse/CPN-2231",
-      "panels": []
-    },
-    {
-      "key": "CPN-2232",
-      "summary": "Platform - Administrative Tasks Q4 2026",
-      "status": "Build & Test",
-      "assignee": "Erin Jones",
-      "duedate": "",
-      "reviewed": "2026-12-07",
-      "labels": [
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-2232",
       "panels": []
     },
     {
@@ -248,25 +267,6 @@
       ],
       "url": "https://cube001.atlassian.net/browse/CPN-2128",
       "panels": []
-    },
-    {
-      "key": "CPN-1317",
-      "summary": "Enterprise in the cloud - Phase 3",
-      "status": "Build & Test",
-      "assignee": "Alistair McPherson",
-      "duedate": "",
-      "reviewed": "2026-11-30",
-      "labels": [
-        "cloud",
-        "infrastructure"
-      ],
-      "url": "https://cube001.atlassian.net/browse/CPN-1317",
-      "panels": [
-        {
-          "type": "info",
-          "text": "16/11/26 Database pipelines have been completed in GitHub and tested in all environments. Compression of the large tables in Enterprise has reduced data volumes and data files have been compressed. Compression has been implemented in UAT and Production. Failover between SQL VMs and SQL MI has been tested with Book issues resolved. The failover process has been documented ready for UAT and Production failovers. Compression and data deletion need to be completed in Prep. SQL MI is being set up for UAT with UAT migration planned for either 21 or 28 Nov and Prod 5 or 12 Dec. Initial BCP/DR testing has been carried out and a format DR test is planned to take place by 20/11."
-        }
-      ]
     },
     {
       "key": "CPN-2258",
