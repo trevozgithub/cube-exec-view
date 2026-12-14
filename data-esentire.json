@@ -1,7 +1,1095 @@
 {
-  "updated": "2026-12-13T23:46:26.604018Z",
-  "total": 4705,
+  "updated": "2026-12-14T11:02:24.724979Z",
+  "total": 4711,
   "items": [
+    {
+      "key": "INC-30315",
+      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "To Do",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30315"
+    },
+    {
+      "key": "INC-30314",
+      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30314"
+    },
+    {
+      "key": "INC-30313",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
+      "status": "Closed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30313"
+    },
+    {
+      "key": "INC-30312",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30312"
+    },
+    {
+      "key": "INC-30311",
+      "summary": "CRITICAL - regconnect-prod-worker-29948790 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30311"
+    },
+    {
+      "key": "INC-30310",
+      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
+      "status": "In Progress",
+      "assignee": "Hasan Iqbal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30310"
+    },
+    {
+      "key": "INC-30309",
+      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30309"
+    },
+    {
+      "key": "INC-30308",
+      "summary": "P3 - PROD - Users unable to log in to RegTransform",
+      "status": "In Progress",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30308"
+    },
+    {
+      "key": "INC-30307",
+      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30307"
+    },
+    {
+      "key": "INC-30306",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Ingested Insights below 50 for 30mins",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30306"
+    },
+    {
+      "key": "INC-30305",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "To Do",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30305"
+    },
+    {
+      "key": "INC-30304",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "To Do",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30304"
+    },
+    {
+      "key": "INC-30303",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 1.0 for 5 minutes on 'API error rate %'",
+      "status": "To Do",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30303"
+    },
+    {
+      "key": "INC-30302",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13132",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30302"
+    },
+    {
+      "key": "INC-30301",
+      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30301"
+    },
+    {
+      "key": "INC-30300",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30300"
+    },
+    {
+      "key": "INC-30299",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 1.0 for 5 minutes on 'API error rate %'",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30299"
+    },
+    {
+      "key": "INC-30298",
+      "summary": "PROD SQL server not available for PROD Transform to write to (DRPSQLPROD01)",
+      "status": "In Progress",
+      "assignee": "Yinka Shoge",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts-From-Staff",
+        "PROD",
+        "alerts"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30298"
+    },
+    {
+      "key": "INC-30297",
+      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30297"
+    },
+    {
+      "key": "INC-30296",
+      "summary": "[NR] editorial-tools-api-test query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30296"
+    },
+    {
+      "key": "INC-30295",
+      "summary": "Intel Prod Content Ingestion Service logging errors",
+      "status": "In Progress",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30295"
+    },
+    {
+      "key": "INC-30294",
+      "summary": "P1 - INTEL/ODEN - UAT/PROD - services are down",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P1",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30294"
+    },
+    {
+      "key": "INC-30293",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30293"
+    },
+    {
+      "key": "INC-30292",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30292"
+    },
+    {
+      "key": "INC-30291",
+      "summary": "P1 - INTEL/ODEN - UAT/PROD - services are down",
+      "status": "Completed",
+      "assignee": "Unassigned",
+      "priority": "P1",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30291"
+    },
+    {
+      "key": "INC-30290",
+      "summary": "Intel Prod Content Ingestion Service logging errors",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30290"
+    },
+    {
+      "key": "INC-30289",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30289"
+    },
+    {
+      "key": "INC-30288",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30288"
+    },
+    {
+      "key": "INC-30287",
+      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30287"
+    },
+    {
+      "key": "INC-30286",
+      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 5 minutes on 'API error rate %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30286"
+    },
+    {
+      "key": "INC-30285",
+      "summary": "[NR] editorial-tools-api-uat query result is > 3.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30285"
+    },
+    {
+      "key": "INC-30284",
+      "summary": "[NR] editorial-tools-api-test query result is > 3.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "To Do",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30284"
+    },
+    {
+      "key": "INC-30283",
+      "summary": "[NR] editorial-tools-api-int query result is > 5.0 for 5 minutes on 'API error rate %'",
+      "status": "To Do",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30283"
+    },
+    {
+      "key": "INC-30282",
+      "summary": "[NR] editorial-tools-api-test query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "In Progress",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30282"
+    },
+    {
+      "key": "INC-30281",
+      "summary": "[NR] editorial-tools-api-dev query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "In Progress",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30281"
+    },
+    {
+      "key": "INC-30280",
+      "summary": "[NR] editorial-tools-api-test query result is > 5.0 for 5 minutes on 'API error rate %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30280"
+    },
+    {
+      "key": "INC-30279",
+      "summary": "[NR] editorial-tools-api-test query result is > 5.0 for 5 minutes on 'API error rate %'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30279"
+    },
+    {
+      "key": "INC-30278",
+      "summary": "[NR] editorial-tools-api-test query result is > 3.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30278"
+    },
+    {
+      "key": "INC-30277",
+      "summary": "Risky Azure Portal sign-in from new Azure-hosted Windows device",
+      "status": "Completed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "PROD",
+        "alerts",
+        "eSentire_Alert"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30277"
+    },
+    {
+      "key": "INC-30276",
+      "summary": "[NR] editorial-tools-api-int query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30276"
+    },
+    {
+      "key": "INC-30275",
+      "summary": "[NR] editorial-tools-api-int query result is > 5.0 for 5 minutes on 'API error rate %'",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30275"
+    },
+    {
+      "key": "INC-30274",
+      "summary": "[NR] editorial-tools-api-test query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30274"
+    },
+    {
+      "key": "INC-30273",
+      "summary": "[NR] editorial-tools-api-dev query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30273"
+    },
+    {
+      "key": "INC-30272",
+      "summary": "[NR] editorial-tools-api-uat query result is > 0.0 on 'FetchRegInsightsJob errors'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30272"
+    },
+    {
+      "key": "INC-30271",
+      "summary": "Risky Azure Portal sign-in from new Azure-hosted Windows device",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30271"
+    },
+    {
+      "key": "INC-30270",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30270"
+    },
+    {
+      "key": "INC-30269",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13131",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30269"
+    },
+    {
+      "key": "INC-30268",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
+      "status": "To Do",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30268"
+    },
+    {
+      "key": "INC-30267",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30267"
+    },
+    {
+      "key": "INC-30266",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
+      "status": "Completed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30266"
+    },
+    {
+      "key": "INC-30265",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
+      "status": "Closed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30265"
+    },
+    {
+      "key": "INC-30264",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30264"
+    },
+    {
+      "key": "INC-30263",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13130",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30263"
+    },
+    {
+      "key": "INC-30262",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
+      "status": "In Progress",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30262"
+    },
+    {
+      "key": "INC-30261",
+      "summary": "Getting Error - While adding Note to UR books",
+      "status": "In Progress",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30261"
+    },
+    {
+      "key": "INC-30260",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30260"
+    },
+    {
+      "key": "INC-30259",
+      "summary": "Your daily Uptrends report: Account overview",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30259"
+    },
+    {
+      "key": "INC-30258",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Text Translations below 50 for 30mins",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30258"
+    },
+    {
+      "key": "INC-30257",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13129",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30257"
+    },
+    {
+      "key": "INC-30256",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
+      "status": "Completed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30256"
+    },
+    {
+      "key": "INC-30255",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "In Progress",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30255"
+    },
+    {
+      "key": "INC-30254",
+      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30254"
+    },
+    {
+      "key": "INC-30253",
+      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30253"
+    },
+    {
+      "key": "INC-30252",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Actioned",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30252"
+    },
+    {
+      "key": "INC-30251",
+      "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
+      "status": "Completed",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30251"
+    },
+    {
+      "key": "INC-30250",
+      "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
+      "status": "Actioned",
+      "assignee": "Michael Angelo Dorio",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30250"
+    },
+    {
+      "key": "INC-30249",
+      "summary": "P2 - RDI - PROD - Errors reported on RDI ",
+      "status": "In Progress",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P2",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts-From-Staff",
+        "PROD",
+        "RDI"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30249"
+    },
+    {
+      "key": "INC-30248",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13128",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30248"
+    },
+    {
+      "key": "INC-30247",
+      "summary": "Experiencing Errors When Attempting to \"Publish\" Books or move them to \"Ready to Publish\"",
+      "status": "In Progress",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30247"
+    },
+    {
+      "key": "INC-30246",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13127",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30246"
+    },
+    {
+      "key": "INC-30245",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "To Do",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30245"
+    },
+    {
+      "key": "INC-30244",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30244"
+    },
+    {
+      "key": "INC-30243",
+      "summary": "One rule from DQ framework running more than 2 hours",
+      "status": "In Progress",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts-From-Staff"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30243"
+    },
+    {
+      "key": "INC-30242",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13126",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30242"
+    },
+    {
+      "key": "INC-30241",
+      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "To Do",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30241"
+    },
+    {
+      "key": "INC-30240",
+      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
+      "status": "Actioned",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30240"
+    },
+    {
+      "key": "INC-30239",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13125",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30239"
+    },
+    {
+      "key": "INC-30238",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Completed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "NewRelic"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30238"
+    },
+    {
+      "key": "INC-30237",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Actioned",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30237"
+    },
+    {
+      "key": "INC-30236",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Text Translations below 50 for 30mins",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30236"
+    },
+    {
+      "key": "INC-30235",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13124",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30235"
+    },
+    {
+      "key": "INC-30234",
+      "summary": "P1- ODEN - PROD - Kaufman Customer stuck in pending status",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P1",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30234"
+    },
+    {
+      "key": "INC-30233",
+      "summary": "Unable to Export Excel Sheets from RM",
+      "status": "In Progress",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30233"
+    },
+    {
+      "key": "INC-30232",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13123",
+      "status": "In Progress",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "BrowserStack"
+      ],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30232"
+    },
+    {
+      "key": "INC-30231",
+      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13123",
+      "status": "Actioned",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30231"
+    },
+    {
+      "key": "INC-30230",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30230"
+    },
+    {
+      "key": "INC-30229",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Johnmar Carlos Wabe",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30229"
+    },
+    {
+      "key": "INC-30228",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "url": "https://cube001.atlassian.net/browse/INC-30228"
+    },
     {
       "key": "INC-30227",
       "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
@@ -31,7 +1119,7 @@
     {
       "key": "INC-30225",
       "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Glenn Ticong",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -40,7 +1128,7 @@
         "NewRelic"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30225"
     },
     {
@@ -58,13 +1146,15 @@
     {
       "key": "INC-30223",
       "summary": "CRITICAL - Enterprise - UAT - P1 - RegInsight Migration syncs are failing (30 minutes +)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30223"
     },
     {
@@ -82,7 +1172,7 @@
     {
       "key": "INC-30221",
       "summary": "CRITICAL - Enterprise - UAT - P1 - RegBook Migration syncs are failing (2 hours+)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Glenn Ticong",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -91,7 +1181,7 @@
         "NewRelic"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30221"
     },
     {
@@ -204,7 +1294,7 @@
         "newrelic"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30212"
     },
     {
@@ -245,7 +1335,7 @@
         "newrelic"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30209"
     },
     {
@@ -1175,12 +2265,12 @@
       "key": "INC-30132",
       "summary": "CRITICAL - regconnect-prod-worker-29948790 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
       "status": "In Progress",
-      "assignee": "Michael Angelo Dorio",
+      "assignee": "Kishan Gohil",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30132"
     },
     {
@@ -1810,7 +2900,7 @@
     {
       "key": "INC-30079",
       "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Glenn Ticong",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -1819,7 +2909,7 @@
         "NewRelic"
       ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30079"
     },
     {
@@ -1957,13 +3047,15 @@
     {
       "key": "INC-30067",
       "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #75395",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30067"
     },
     {
@@ -2173,13 +3265,15 @@
     {
       "key": "INC-30049",
       "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-13",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30049"
     },
     {
@@ -2283,13 +3377,15 @@
     {
       "key": "INC-30040",
       "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Mapper Throughput below 50 for 30mins",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30040"
     },
     {
@@ -2319,13 +3415,15 @@
     {
       "key": "INC-30037",
       "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #13097",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30037"
     },
     {
@@ -2355,13 +3453,15 @@
     {
       "key": "INC-30034",
       "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30034"
     },
     {
@@ -2403,13 +3503,15 @@
     {
       "key": "INC-30030",
       "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30030"
     },
     {
@@ -2657,13 +3759,15 @@
     {
       "key": "INC-30009",
       "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-30009"
     },
     {
@@ -2777,13 +3881,15 @@
     {
       "key": "INC-29999",
       "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 1.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29999"
     },
     {
@@ -2813,13 +3919,15 @@
     {
       "key": "INC-29996",
       "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29996"
     },
     {
@@ -2849,13 +3957,15 @@
     {
       "key": "INC-29993",
       "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 1.0 for 2 minutes on '[D5] Functions - Container restart spike'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29993"
     },
     {
@@ -2897,7 +4007,7 @@
     {
       "key": "INC-29989",
       "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #77884",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Earl Francisco",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -2908,7 +4018,7 @@
         "newrelic"
       ],
       "created": "2026-12-12",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29989"
     },
     {
@@ -3217,25 +4327,29 @@
     {
       "key": "INC-29965",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29965"
     },
     {
       "key": "INC-29964",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29964"
     },
     {
@@ -3265,13 +4379,15 @@
     {
       "key": "INC-29961",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29961"
     },
     {
@@ -3935,13 +5051,15 @@
     {
       "key": "INC-29907",
       "summary": "CRITICAL - Enterprise -  CUBEPROD1FS02 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Dan Palmer",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29907"
     },
     {
@@ -4151,7 +5269,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29890"
     },
     {
@@ -4163,7 +5281,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29889"
     },
     {
@@ -4211,7 +5329,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29885"
     },
     {
@@ -4270,12 +5388,12 @@
       "key": "INC-29880",
       "summary": "P3 - ODEN - PROD - Enhancement Request|  FARMERS GROUP INC | Case# 00017688",
       "status": "In Progress",
-      "assignee": "Nazir Ahmed",
+      "assignee": "David Paterson",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29880"
     },
     {
@@ -4401,7 +5519,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29870"
     },
     {
@@ -4418,7 +5536,7 @@
         "PROD"
       ],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29869"
     },
     {
@@ -4430,7 +5548,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29868"
     },
     {
@@ -4773,7 +5891,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-11",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29841"
     },
     {
@@ -6517,7 +7635,7 @@
     {
       "key": "INC-29704",
       "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Zyra Nicolas",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -6527,7 +7645,7 @@
         "UAT"
       ],
       "created": "2026-12-09",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29704"
     },
     {
@@ -6887,13 +8005,15 @@
     {
       "key": "INC-29675",
       "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29947370-s6d92 query result is > 1.0 for 5 minutes on '[A3] Stateful - Pods not ready'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-09",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29675"
     },
     {
@@ -8121,13 +9241,15 @@
     {
       "key": "INC-29580",
       "summary": "CRITICAL - Enterprise -  - K8s Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Zyra Nicolas",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-08",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29580"
     },
     {
@@ -9532,7 +10654,7 @@
         "PROD"
       ],
       "created": "2026-12-07",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29470"
     },
     {
@@ -13047,7 +14169,7 @@
     {
       "key": "INC-29186",
       "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL05 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Glenn Ticong",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -13056,7 +14178,7 @@
         "NewRelic"
       ],
       "created": "2026-12-06",
-      "updated": "2026-12-10",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-29186"
     },
     {
@@ -25438,7 +26560,7 @@
         "Database"
       ],
       "created": "2026-12-01",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-28188"
     },
     {
@@ -29283,7 +30405,7 @@
         "PROD"
       ],
       "created": "2026-11-30",
-      "updated": "2026-12-09",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-27883"
     },
     {
@@ -51908,7 +53030,7 @@
         "Alerts-From-Staff"
       ],
       "created": "2026-11-18",
-      "updated": "2026-12-02",
+      "updated": "2026-12-14",
       "url": "https://cube001.atlassian.net/browse/INC-26089"
     },
     {
@@ -57983,1022 +59105,6 @@
       "created": "2026-11-14",
       "updated": "2026-11-14",
       "url": "https://cube001.atlassian.net/browse/INC-25600"
-    },
-    {
-      "key": "INC-25599",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75175",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25599"
-    },
-    {
-      "key": "INC-25598",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75174",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25598"
-    },
-    {
-      "key": "INC-25597",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75173",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25597"
-    },
-    {
-      "key": "INC-25596",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 40 minutes",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "Alerts",
-        "Azure",
-        "NewRelic",
-        "RegInsight"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25596"
-    },
-    {
-      "key": "INC-25595",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 40 minutes",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25595"
-    },
-    {
-      "key": "INC-25594",
-      "summary": "CRITICAL - SSO - PROD - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "Alerts",
-        "NewRelic",
-        "RegInsight"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25594"
-    },
-    {
-      "key": "INC-25593",
-      "summary": "CRITICAL - SSO - PROD - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25593"
-    },
-    {
-      "key": "INC-25592",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75172",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25592"
-    },
-    {
-      "key": "INC-25591",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75171",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25591"
-    },
-    {
-      "key": "INC-25590",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75170",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25590"
-    },
-    {
-      "key": "INC-25589",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75169",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25589"
-    },
-    {
-      "key": "INC-25588",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75168",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25588"
-    },
-    {
-      "key": "INC-25587",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75167",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25587"
-    },
-    {
-      "key": "INC-25586",
-      "summary": "CRITICAL - ENTERPRISE - PROD - pdf-conversion-service-f8ddd897-lbfdn query result is >= 1.0 for 5 minutes on '[A3] Stateless - Pods not ready'",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "RegInsight",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-17",
-      "url": "https://cube001.atlassian.net/browse/INC-25586"
-    },
-    {
-      "key": "INC-25585",
-      "summary": "CRITICAL - ENTERPRISE - PROD - pdf-conversion-service-f8ddd897-lbfdn query result is >= 1.0 for 5 minutes on '[A3] Stateless - Pods not ready'",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25585"
-    },
-    {
-      "key": "INC-25584",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75166",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25584"
-    },
-    {
-      "key": "INC-25583",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75165",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25583"
-    },
-    {
-      "key": "INC-25582",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75164",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25582"
-    },
-    {
-      "key": "INC-25581",
-      "summary": "Your daily Uptrends report: Account overview",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25581"
-    },
-    {
-      "key": "INC-25580",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75163",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25580"
-    },
-    {
-      "key": "INC-25579",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75162",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25579"
-    },
-    {
-      "key": "INC-25578",
-      "summary": "CRITICAL - SSO - PROD -  CUBEDMIIS - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-18",
-      "url": "https://cube001.atlassian.net/browse/INC-25578"
-    },
-    {
-      "key": "INC-25577",
-      "summary": "CRITICAL - SSO - PROD -  CUBEDMIIS - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25577"
-    },
-    {
-      "key": "INC-25576",
-      "summary": "CRITICAL - SSO - PROD -  CUBEPROD1SQL05 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25576"
-    },
-    {
-      "key": "INC-25575",
-      "summary": "CRITICAL - SSO - PROD -  CUBEPROD1SQL03 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25575"
-    },
-    {
-      "key": "INC-25574",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75161",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25574"
-    },
-    {
-      "key": "INC-25573",
-      "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29910670-8hmwh query result is > 1.0 for 5 minutes on '[A3] Stateful - Pods not ready'",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-17",
-      "url": "https://cube001.atlassian.net/browse/INC-25573"
-    },
-    {
-      "key": "INC-25572",
-      "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29910670-8hmwh query result is > 1.0 for 5 minutes on '[A3] Stateful - Pods not ready'",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25572"
-    },
-    {
-      "key": "INC-25571",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75160",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25571"
-    },
-    {
-      "key": "INC-25570",
-      "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 3.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25570"
-    },
-    {
-      "key": "INC-25569",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75159",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25569"
-    },
-    {
-      "key": "INC-25568",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75158",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25568"
-    },
-    {
-      "key": "INC-25567",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75157",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25567"
-    },
-    {
-      "key": "INC-25566",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75156",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25566"
-    },
-    {
-      "key": "INC-25565",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75155",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25565"
-    },
-    {
-      "key": "INC-25564",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75154",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25564"
-    },
-    {
-      "key": "INC-25563",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75153",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25563"
-    },
-    {
-      "key": "INC-25562",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75152",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25562"
-    },
-    {
-      "key": "INC-25561",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75151",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25561"
-    },
-    {
-      "key": "INC-25560",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75150",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25560"
-    },
-    {
-      "key": "INC-25559",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25559"
-    },
-    {
-      "key": "INC-25558",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75149",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25558"
-    },
-    {
-      "key": "INC-25557",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75148",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25557"
-    },
-    {
-      "key": "INC-25556",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75147",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25556"
-    },
-    {
-      "key": "INC-25555",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75146",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25555"
-    },
-    {
-      "key": "INC-25554",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25554"
-    },
-    {
-      "key": "INC-25553",
-      "summary": "CRITICAL - INTEL - PROD - [critical]  - INTEL 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25553"
-    },
-    {
-      "key": "INC-25552",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75145",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25552"
-    },
-    {
-      "key": "INC-25551",
-      "summary": "Validator Service: No Insights Were Published in Last 60 Minutes",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25551"
-    },
-    {
-      "key": "INC-25550",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75144",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25550"
-    },
-    {
-      "key": "INC-25549",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75143",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25549"
-    },
-    {
-      "key": "INC-25548",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25548"
-    },
-    {
-      "key": "INC-25547",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25547"
-    },
-    {
-      "key": "INC-25546",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75142",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25546"
-    },
-    {
-      "key": "INC-25545",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #72631",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25545"
-    },
-    {
-      "key": "INC-25544",
-      "summary": "Validator Service: No Insights Were Published in Last 60 Minutes",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25544"
-    },
-    {
-      "key": "INC-25543",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #72631",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25543"
-    },
-    {
-      "key": "INC-25542",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75141",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25542"
-    },
-    {
-      "key": "INC-25541",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75140",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25541"
-    },
-    {
-      "key": "INC-25540",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25540"
-    },
-    {
-      "key": "INC-25539",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 40 minutes",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25539"
-    },
-    {
-      "key": "INC-25538",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75139",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25538"
-    },
-    {
-      "key": "INC-25537",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75138",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25537"
-    },
-    {
-      "key": "INC-25536",
-      "summary": "CRITICAL - INTEL - PROD - [critical]  - INTEL 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25536"
-    },
-    {
-      "key": "INC-25535",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25535"
-    },
-    {
-      "key": "INC-25534",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25534"
-    },
-    {
-      "key": "INC-25533",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75137",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25533"
-    },
-    {
-      "key": "INC-25532",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25532"
-    },
-    {
-      "key": "INC-25531",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75136",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25531"
-    },
-    {
-      "key": "INC-25530",
-      "summary": "CRITICAL - SSO - PROD - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25530"
-    },
-    {
-      "key": "INC-25529",
-      "summary": "CRITICAL - SSO - PROD - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25529"
-    },
-    {
-      "key": "INC-25528",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25528"
-    },
-    {
-      "key": "INC-25527",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75135",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25527"
-    },
-    {
-      "key": "INC-25526",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75134",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25526"
-    },
-    {
-      "key": "INC-25525",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75133",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25525"
-    },
-    {
-      "key": "INC-25524",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75132",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25524"
-    },
-    {
-      "key": "INC-25523",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25523"
-    },
-    {
-      "key": "INC-25522",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 40 minutes",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25522"
-    },
-    {
-      "key": "INC-25521",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25521"
-    },
-    {
-      "key": "INC-25520",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75131",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-14",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25520"
-    },
-    {
-      "key": "INC-25519",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 40 minutes",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-13",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25519"
-    },
-    {
-      "key": "INC-25518",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-13",
-      "updated": "2026-11-14",
-      "url": "https://cube001.atlassian.net/browse/INC-25518"
     }
   ]
 }
