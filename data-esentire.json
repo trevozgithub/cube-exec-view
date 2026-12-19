@@ -1,15 +1,139 @@
 {
-  "updated": "2026-12-19T08:34:55.654852Z",
-  "total": 4576,
+  "updated": "2026-12-19T14:37:28.389899Z",
+  "total": 4536,
   "items": [
     {
-      "key": "INC-30805",
+      "key": "INC-30815",
       "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
       "status": "To Do",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30815"
+    },
+    {
+      "key": "INC-30814",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "To Do",
+      "assignee": "Unassigned",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30814"
+    },
+    {
+      "key": "INC-30813",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30813"
+    },
+    {
+      "key": "INC-30812",
+      "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
+      "status": "Completed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30812"
+    },
+    {
+      "key": "INC-30811",
+      "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
+      "status": "Actioned",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30811"
+    },
+    {
+      "key": "INC-30810",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30810"
+    },
+    {
+      "key": "INC-30809",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
+      "status": "In Progress",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30809"
+    },
+    {
+      "key": "INC-30808",
+      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
+      "status": "Actioned",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30808"
+    },
+    {
+      "key": "INC-30807",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30807"
+    },
+    {
+      "key": "INC-30806",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30806"
+    },
+    {
+      "key": "INC-30805",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Completed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-19",
       "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30805"
@@ -53,11 +177,13 @@
     {
       "key": "INC-30801",
       "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-19",
       "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30801"
@@ -77,11 +203,13 @@
     {
       "key": "INC-30799",
       "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-19",
       "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30799"
@@ -2323,7 +2451,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-17",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30617"
     },
     {
@@ -56769,633 +56897,6 @@
       "created": "2026-11-19",
       "updated": "2026-11-19",
       "url": "https://cube001.atlassian.net/browse/INC-26274"
-    },
-    {
-      "key": "INC-26273",
-      "summary": "CRITICAL - Enterprise - piuattranslate-be-0100000F - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26273"
-    },
-    {
-      "key": "INC-26272",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Completed",
-      "assignee": "Dapo Afolabi",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26272"
-    },
-    {
-      "key": "INC-26271",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26271"
-    },
-    {
-      "key": "INC-26270",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26270"
-    },
-    {
-      "key": "INC-26269",
-      "summary": "CRITICAL - Enterprise - piuattranslate-be-0100000E - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26269"
-    },
-    {
-      "key": "INC-26268",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26268"
-    },
-    {
-      "key": "INC-26267",
-      "summary": "HIGH - ENTERPRISE - UAT - k8s:shared-UAT-uks-statefulaks-01:enterprise-consumer-search-functions:pod:regrequester-function-6d6d4dd898-cxw2m query result is > 1.0 for 5 minutes on '[D6] Functions - Pod Unhealthy event'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26267"
-    },
-    {
-      "key": "INC-26266",
-      "summary": "CRITICAL - ENTERPRISE - UAT - enterprise-uat-regrequester-uks query result is > 5.0 for 5 minutes on 'Service error-rate breach'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26266"
-    },
-    {
-      "key": "INC-26265",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26265"
-    },
-    {
-      "key": "INC-26264",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26264"
-    },
-    {
-      "key": "INC-26263",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26263"
-    },
-    {
-      "key": "INC-26262",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26262"
-    },
-    {
-      "key": "INC-26261",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26261"
-    },
-    {
-      "key": "INC-26260",
-      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Completed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "Pipeline",
-        "RegInsight",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26260"
-    },
-    {
-      "key": "INC-26259",
-      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "Actioned",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26259"
-    },
-    {
-      "key": "INC-26258",
-      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #12536",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26258"
-    },
-    {
-      "key": "INC-26257",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26257"
-    },
-    {
-      "key": "INC-26256",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26256"
-    },
-    {
-      "key": "INC-26255",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration sync failed (1 hour)",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26255"
-    },
-    {
-      "key": "INC-26254",
-      "summary": "CRITICAL - Enterprise - piuattranslate-be-0100000E - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "Utilization",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26254"
-    },
-    {
-      "key": "INC-26253",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26253"
-    },
-    {
-      "key": "INC-26252",
-      "summary": "CRITICAL - Enterprise - piuattranslate-be-0100000F - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26252"
-    },
-    {
-      "key": "INC-26251",
-      "summary": "CRITICAL - Enterprise - piuattranslate-be-0100000E - RAM Utilisation > 90% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26251"
-    },
-    {
-      "key": "INC-26250",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26250"
-    },
-    {
-      "key": "INC-26249",
-      "summary": "[NR] editorial-tools-api-test query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26249"
-    },
-    {
-      "key": "INC-26248",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26248"
-    },
-    {
-      "key": "INC-26247",
-      "summary": "[NR] editorial-tools-api-test query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26247"
-    },
-    {
-      "key": "INC-26246",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26246"
-    },
-    {
-      "key": "INC-26245",
-      "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect-1 query result is < 20.0 for 2 minutes on '[C2] Debezium - Running pod count dropped'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26245"
-    },
-    {
-      "key": "INC-26244",
-      "summary": "Test Reporting & Analytics run insights for run: RM-Health-Tests #12534",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26244"
-    },
-    {
-      "key": "INC-26243",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26243"
-    },
-    {
-      "key": "INC-26242",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75652",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26242"
-    },
-    {
-      "key": "INC-26241",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75652",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26241"
-    },
-    {
-      "key": "INC-26240",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26240"
-    },
-    {
-      "key": "INC-26239",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26239"
-    },
-    {
-      "key": "INC-26238",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26238"
-    },
-    {
-      "key": "INC-26237",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26237"
-    },
-    {
-      "key": "INC-26236",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26236"
-    },
-    {
-      "key": "INC-26235",
-      "summary": "[NR] editorial-tools-api-test query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26235"
-    },
-    {
-      "key": "INC-26234",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26234"
-    },
-    {
-      "key": "INC-26233",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26233"
-    },
-    {
-      "key": "INC-26232",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26232"
-    },
-    {
-      "key": "INC-26231",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-intel01tmp-17713213-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26231"
-    },
-    {
-      "key": "INC-26230",
-      "summary": "CRITICAL - regconnect-prod-worker-29806380 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26230"
-    },
-    {
-      "key": "INC-26229",
-      "summary": "CRITICAL - regconnect-prod-worker-29806380 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26229"
-    },
-    {
-      "key": "INC-26228",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26228"
-    },
-    {
-      "key": "INC-26227",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26227"
-    },
-    {
-      "key": "INC-26226",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26226"
-    },
-    {
-      "key": "INC-26225",
-      "summary": "[NR] editorial-tools-api-int query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Actioned",
-      "assignee": "Silver Dangeros",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26225"
-    },
-    {
-      "key": "INC-26224",
-      "summary": "[NR] editorial-tools-api-test query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Editorial-Tools"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26224"
     }
   ]
 }
