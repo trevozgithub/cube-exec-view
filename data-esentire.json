@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-19T18:49:33.077296Z",
-  "total": 4523,
+  "updated": "2026-12-19T21:46:40.849222Z",
+  "total": 4517,
   "items": [
+    {
+      "key": "INC-30825",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30825"
+    },
+    {
+      "key": "INC-30824",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30824"
+    },
+    {
+      "key": "INC-30823",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30823"
+    },
+    {
+      "key": "INC-30822",
+      "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 1.0 for 2 minutes on '[D5] Functions - Container restart spike'",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30822"
+    },
     {
       "key": "INC-30821",
       "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29961720-zzwcz query result is >= 1.0 for 5 minutes on '[A3] Stateless - Pods not ready'",
@@ -17,7 +65,7 @@
     {
       "key": "INC-30820",
       "summary": "Sign-in from first-seen ExpressVPN network organization",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Earl Francisco",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -857,13 +905,18 @@
     {
       "key": "INC-30753",
       "summary": "P3-ODEN-PROD - Case# 00018263 | DMI INSURANCE SERVICES INC",
-      "status": "To Do",
+      "status": "In Progress",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7",
+        "Alerts",
+        "ODEN",
+        "PROD"
+      ],
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30753"
     },
     {
@@ -2915,11 +2968,16 @@
     {
       "key": "INC-30586",
       "summary": "P3 - ODEN - PROD - STAR INSURANCE CO: Non-Renewal Notice's - Producer information wouldn\u2019t populate | Case# 00017898",
-      "status": "To Do",
+      "status": "In Progress",
       "assignee": "David Paterson",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7",
+        "Alerts",
+        "ODEN",
+        "PROD"
+      ],
       "created": "2026-12-16",
       "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30586"
@@ -3115,7 +3173,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-16",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30570"
     },
     {
@@ -3721,7 +3779,7 @@
         "eSentire_Alert"
       ],
       "created": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30522"
     },
     {
@@ -3817,7 +3875,7 @@
     {
       "key": "INC-30512",
       "summary": "P2 - Oden - PROD - Arch Insurance: Policy import fails, 22 records couldn't be created due to invalid data and 11 skipped - Case# 00018152",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -3826,7 +3884,7 @@
         "PROD"
       ],
       "created": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30512"
     },
     {
@@ -5529,7 +5587,7 @@
         "PROD"
       ],
       "created": "2026-12-14",
-      "updated": "2026-12-16",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-30377"
     },
     {
@@ -27615,7 +27673,7 @@
     {
       "key": "INC-28611",
       "summary": "P3 - Oden - PROD - Summaries missing from Library and Chart Builder - Case# 00017819",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -27624,7 +27682,7 @@
         "PROD"
       ],
       "created": "2026-12-03",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-28611"
     },
     {
@@ -27956,7 +28014,7 @@
     {
       "key": "INC-28584",
       "summary": "P3 - Oden - PROD - Two users can't log in, login loops back to email - Case# 00017791",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -27965,7 +28023,7 @@
         "PROD"
       ],
       "created": "2026-12-03",
-      "updated": "2026-12-15",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-28584"
     },
     {
@@ -32845,13 +32903,15 @@
     {
       "key": "INC-28192",
       "summary": "P3- ODEN - PROD - Case# 00017789 | CANOPIUS INSURANCE SVCS - PT100862",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-01",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-28192"
     },
     {
@@ -35973,7 +36033,7 @@
     {
       "key": "INC-27943",
       "summary": "P2 - ODEN - Berkley Custom - PROD - Incorrect notice issue date after migration, all show 11/27/26 - Case# 00017747",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -35982,7 +36042,7 @@
         "PROD"
       ],
       "created": "2026-11-30",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-27943"
     },
     {
@@ -45746,7 +45806,7 @@
     {
       "key": "INC-27166",
       "summary": "P3 - ODEN - PROD - Can't log in, no email option for MFA - Case# 00017688",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -45757,7 +45817,7 @@
         "PROD"
       ],
       "created": "2026-11-25",
-      "updated": "2026-12-11",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-27166"
     },
     {
@@ -46135,7 +46195,7 @@
     {
       "key": "INC-27136",
       "summary": "P3 - ODEN - PROD - Clipped policy number and carrier on generated PDFs - Case# 00017627",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -46145,7 +46205,7 @@
         "ODEN"
       ],
       "created": "2026-11-25",
-      "updated": "2026-12-14",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-27136"
     },
     {
@@ -47396,7 +47456,7 @@
         "PROD"
       ],
       "created": "2026-11-24",
-      "updated": "2026-12-08",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-27039"
     },
     {
@@ -49240,7 +49300,7 @@
         "24x7"
       ],
       "created": "2026-11-23",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "url": "https://cube001.atlassian.net/browse/INC-26892"
     },
     {
@@ -56634,126 +56694,6 @@
       "created": "2026-11-19",
       "updated": "2026-11-19",
       "url": "https://cube001.atlassian.net/browse/INC-26303"
-    },
-    {
-      "key": "INC-26302",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26302"
-    },
-    {
-      "key": "INC-26301",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26301"
-    },
-    {
-      "key": "INC-26300",
-      "summary": "P3 - ODEN - PROD - ALLRISK: Error File not generated | Case# 00017426",
-      "status": "In Progress",
-      "assignee": "Dadabasha Shaik",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-12-17",
-      "url": "https://cube001.atlassian.net/browse/INC-26300"
-    },
-    {
-      "key": "INC-26299",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function-bdd49bbfb-hrxv7 query result is > 0.0 for 2 minutes on '[D3] Functions - Pod not ready'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26299"
-    },
-    {
-      "key": "INC-26298",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26298"
-    },
-    {
-      "key": "INC-26297",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 3.0 for 2 minutes on '[D5] Functions - Container restart spike'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26297"
-    },
-    {
-      "key": "INC-26296",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26296"
-    },
-    {
-      "key": "INC-26295",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26295"
-    },
-    {
-      "key": "INC-26294",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Follow/GetLibraryUpdates/{query}' > 4000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26294"
-    },
-    {
-      "key": "INC-26293",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26293"
     }
   ]
 }
