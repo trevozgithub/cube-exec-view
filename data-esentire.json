@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-19T21:46:40.849222Z",
-  "total": 4517,
+  "updated": "2026-12-20T00:09:48.907380Z",
+  "total": 4506,
   "items": [
+    {
+      "key": "INC-30832",
+      "summary": "Service account self-grant of Vertex AI role denied",
+      "status": "To Do",
+      "assignee": "ServiceDesk",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30832"
+    },
+    {
+      "key": "INC-30831",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30831"
+    },
+    {
+      "key": "INC-30830",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30830"
+    },
+    {
+      "key": "INC-30829",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30829"
+    },
+    {
+      "key": "INC-30828",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30828"
+    },
+    {
+      "key": "INC-30827",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30827"
+    },
+    {
+      "key": "INC-30826",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "url": "https://cube001.atlassian.net/browse/INC-30826"
+    },
     {
       "key": "INC-30825",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
@@ -56468,232 +56552,6 @@
       "created": "2026-11-20",
       "updated": "2026-11-20",
       "url": "https://cube001.atlassian.net/browse/INC-26321"
-    },
-    {
-      "key": "INC-26320",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26320"
-    },
-    {
-      "key": "INC-26319",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26319"
-    },
-    {
-      "key": "INC-26318",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26318"
-    },
-    {
-      "key": "INC-26317",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-transform03-31435348-vmss00036g query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26317"
-    },
-    {
-      "key": "INC-26316",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26316"
-    },
-    {
-      "key": "INC-26315",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26315"
-    },
-    {
-      "key": "INC-26314",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26314"
-    },
-    {
-      "key": "INC-26313",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26313"
-    },
-    {
-      "key": "INC-26312",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26312"
-    },
-    {
-      "key": "INC-26311",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26311"
-    },
-    {
-      "key": "INC-26310",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26310"
-    },
-    {
-      "key": "INC-26309",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26309"
-    },
-    {
-      "key": "INC-26308",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "kubernetes"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26308"
-    },
-    {
-      "key": "INC-26307",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75700",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "RegControl"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26307"
-    },
-    {
-      "key": "INC-26306",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75700",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26306"
-    },
-    {
-      "key": "INC-26305",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26305"
-    },
-    {
-      "key": "INC-26304",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Pipeline-Content"
-      ],
-      "created": "2026-11-19",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26304"
-    },
-    {
-      "key": "INC-26303",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26303"
     }
   ]
 }
