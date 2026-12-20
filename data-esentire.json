@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-20T19:45:00.198217Z",
-  "total": 4445,
+  "updated": "2026-12-20T22:54:16.682754Z",
+  "total": 4409,
   "items": [
+    {
+      "key": "INC-30900",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30900"
+    },
+    {
+      "key": "INC-30899",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30899"
+    },
+    {
+      "key": "INC-30898",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30898"
+    },
+    {
+      "key": "INC-30897",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30897"
+    },
+    {
+      "key": "INC-30896",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30896"
+    },
+    {
+      "key": "INC-30895",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30895"
+    },
+    {
+      "key": "INC-30894",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://cube001.atlassian.net/browse/INC-30894"
+    },
     {
       "key": "INC-30893",
       "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 1.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
@@ -377,11 +461,13 @@
     {
       "key": "INC-30862",
       "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Michael Angelo Dorio",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-20",
       "updated": "2026-12-20",
       "url": "https://cube001.atlassian.net/browse/INC-30862"
@@ -1971,7 +2057,7 @@
         "PROD"
       ],
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "url": "https://cube001.atlassian.net/browse/INC-30735"
     },
     {
@@ -55207,557 +55293,6 @@
       "created": "2026-11-20",
       "updated": "2026-11-20",
       "url": "https://cube001.atlassian.net/browse/INC-26486"
-    },
-    {
-      "key": "INC-26485",
-      "summary": "Validator Service: No Insights Were Published in Last 60 Minutes",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26485"
-    },
-    {
-      "key": "INC-26484",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL10 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "PROD",
-        "SQL"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26484"
-    },
-    {
-      "key": "INC-26483",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL11 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "PROD",
-        "SQL"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26483"
-    },
-    {
-      "key": "INC-26482",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL12 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "PROD",
-        "SQL"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26482"
-    },
-    {
-      "key": "INC-26481",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26481"
-    },
-    {
-      "key": "INC-26480",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26480"
-    },
-    {
-      "key": "INC-26479",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL12 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26479"
-    },
-    {
-      "key": "INC-26478",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL10 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26478"
-    },
-    {
-      "key": "INC-26477",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL11 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26477"
-    },
-    {
-      "key": "INC-26476",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26476"
-    },
-    {
-      "key": "INC-26475",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26475"
-    },
-    {
-      "key": "INC-26474",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26474"
-    },
-    {
-      "key": "INC-26473",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26473"
-    },
-    {
-      "key": "INC-26472",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73285",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26472"
-    },
-    {
-      "key": "INC-26471",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75796",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26471"
-    },
-    {
-      "key": "INC-26470",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73286",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26470"
-    },
-    {
-      "key": "INC-26469",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-transform03-31435348-vmss00036g query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26469"
-    },
-    {
-      "key": "INC-26468",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75795",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26468"
-    },
-    {
-      "key": "INC-26467",
-      "summary": "P3 - PROD - ODEN - RYAN SPECIALTY GROUP: UAT account no notification | Case# 00017571",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "Alerts",
-        "ODEN"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-12-19",
-      "url": "https://cube001.atlassian.net/browse/INC-26467"
-    },
-    {
-      "key": "INC-26466",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75794",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26466"
-    },
-    {
-      "key": "INC-26465",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-transform03-31435348-vmss00036g query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26465"
-    },
-    {
-      "key": "INC-26464",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73283",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26464"
-    },
-    {
-      "key": "INC-26463",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75793",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26463"
-    },
-    {
-      "key": "INC-26462",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26462"
-    },
-    {
-      "key": "INC-26461",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73282",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26461"
-    },
-    {
-      "key": "INC-26460",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75792",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26460"
-    },
-    {
-      "key": "INC-26459",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73281",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26459"
-    },
-    {
-      "key": "INC-26458",
-      "summary": "Validator Service: No Insights Were Published in Last 60 Minutes",
-      "status": "Completed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26458"
-    },
-    {
-      "key": "INC-26457",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75791",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26457"
-    },
-    {
-      "key": "INC-26456",
-      "summary": "P3 - ODEN - PROD - NATL AMERICAN INSURANCE CO: Policy creation relevant record doesn't come up immediately | Case# 00017567",
-      "status": "In Progress",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-12-10",
-      "url": "https://cube001.atlassian.net/browse/INC-26456"
-    },
-    {
-      "key": "INC-26455",
-      "summary": "Validator Service: No Insights Were Published in Last 60 Minutes",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26455"
-    },
-    {
-      "key": "INC-26454",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75790",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26454"
-    },
-    {
-      "key": "INC-26453",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 45 minutes",
-      "status": "Completed",
-      "assignee": "Dany Majard",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-26453"
-    },
-    {
-      "key": "INC-26452",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73279",
-      "status": "Completed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26452"
-    },
-    {
-      "key": "INC-26451",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75789",
-      "status": "Completed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26451"
-    },
-    {
-      "key": "INC-26450",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73279",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26450"
-    },
-    {
-      "key": "INC-26449",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #75789",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26449"
-    },
-    {
-      "key": "INC-26448",
-      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
-      "status": "Completed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-21",
-      "url": "https://cube001.atlassian.net/browse/INC-26448"
-    },
-    {
-      "key": "INC-26447",
-      "summary": "[ALERT - Critical] cf-insight2bq-management reports no new insights on Azure for 45 minutes",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26447"
-    },
-    {
-      "key": "INC-26446",
-      "summary": "CRITICAL - ENTERPRISE - UAT - enterprise-uat-elasticinsightupdater-uks query result is > 5.0 for 5 minutes on 'Service error-rate breach'",
-      "status": "Completed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26446"
-    },
-    {
-      "key": "INC-26445",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 1.0 for 2 minutes on '[D5] Functions - Container restart spike'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26445"
-    },
-    {
-      "key": "INC-26444",
-      "summary": "Signal lost for 30 minutes on 'RegInsight Extractor-Prod - Loss of Signal'",
-      "status": "Actioned",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26444"
-    },
-    {
-      "key": "INC-26443",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Raemon Dela Pena",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "url": "https://cube001.atlassian.net/browse/INC-26443"
     }
   ]
 }
