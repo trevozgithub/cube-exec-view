@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-22T19:21:30.261881Z",
-  "total": 4304,
+  "updated": "2026-12-22T23:55:08.255014Z",
+  "total": 4278,
   "items": [
+    {
+      "key": "INC-31052",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31052"
+    },
+    {
+      "key": "INC-31051",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31051"
+    },
+    {
+      "key": "INC-31050",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31050"
+    },
+    {
+      "key": "INC-31049",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31049"
+    },
+    {
+      "key": "INC-31048",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31048"
+    },
+    {
+      "key": "INC-31047",
+      "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29966100-66g9x query result is >= 1.0 for 5 minutes on '[A3] Stateless - Pods not ready'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31047"
+    },
+    {
+      "key": "INC-31046",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31046"
+    },
+    {
+      "key": "INC-31045",
+      "summary": "P3 - ODEN - PROD - US INVESTMENT CO | Case# 00018354",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31045"
+    },
+    {
+      "key": "INC-31044",
+      "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 1.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
+      "status": "In Progress",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31044"
+    },
+    {
+      "key": "INC-31043",
+      "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 1.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31043"
+    },
     {
       "key": "INC-31042",
       "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 3.0 for 2 minutes on '[D5] Functions - Container restart spike'",
@@ -83,7 +203,7 @@
     {
       "key": "INC-31037",
       "summary": "P3 - Oden - PROD - GenStar Insurance Services, LLC: Notice stays \"Processing\" after Create Notice until refresh, then opens on Policyholder - Case# 00018301",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -161,11 +281,13 @@
     {
       "key": "INC-31031",
       "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31031"
@@ -197,11 +319,13 @@
     {
       "key": "INC-31028",
       "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31028"
@@ -526,11 +650,13 @@
     {
       "key": "INC-31002",
       "summary": "CRITICAL - Enterprise - UAT - P1 - RegBook Migration syncs are failing (2 hours+)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31002"
@@ -1742,7 +1868,7 @@
       "key": "INC-30904",
       "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL04 - Storage Utilisation > 80% for 30 Minutes",
       "status": "In Progress",
-      "assignee": "Glenn Ticong",
+      "assignee": "Ravali Billakanti",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [
@@ -1750,7 +1876,7 @@
         "NewRelic"
       ],
       "created": "2026-12-20",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30904"
     },
     {
@@ -4178,11 +4304,13 @@
     {
       "key": "INC-30708",
       "summary": "CRITICAL - regconnect-prod-worker-29948670 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-18",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30708"
@@ -4550,7 +4678,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-18",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30679"
     },
     {
@@ -5647,13 +5775,15 @@
     {
       "key": "INC-30589",
       "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-16",
-      "updated": "2026-12-20",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30589"
     },
     {
@@ -8003,13 +8133,15 @@
     {
       "key": "INC-30400",
       "summary": "CRITICAL - Enterprise -  - K8s Storage Utilisation > 80% for 30 Minutes",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-14",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30400"
     },
     {
@@ -9483,7 +9615,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-14",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30283"
     },
     {
@@ -10014,13 +10146,15 @@
     {
       "key": "INC-30241",
       "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Johnmar Carlos Wabe",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-14",
-      "updated": "2026-12-20",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30241"
     },
     {
@@ -34246,7 +34380,7 @@
         "RM"
       ],
       "created": "2026-12-02",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-28303"
     },
     {
@@ -36152,7 +36286,7 @@
         "PROD"
       ],
       "created": "2026-12-01",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-28151"
     },
     {
@@ -50771,7 +50905,7 @@
         "eSentire_Alert"
       ],
       "created": "2026-11-24",
-      "updated": "2026-12-08",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-26992"
     },
     {
@@ -53557,462 +53691,6 @@
       "created": "2026-11-23",
       "updated": "2026-11-23",
       "url": "https://cube001.atlassian.net/browse/INC-26770"
-    },
-    {
-      "key": "INC-26769",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-23",
-      "url": "https://cube001.atlassian.net/browse/INC-26769"
-    },
-    {
-      "key": "INC-26768",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-23",
-      "url": "https://cube001.atlassian.net/browse/INC-26768"
-    },
-    {
-      "key": "INC-26767",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26767"
-    },
-    {
-      "key": "INC-26766",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-23",
-      "url": "https://cube001.atlassian.net/browse/INC-26766"
-    },
-    {
-      "key": "INC-26765",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26765"
-    },
-    {
-      "key": "INC-26764",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26764"
-    },
-    {
-      "key": "INC-26763",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26763"
-    },
-    {
-      "key": "INC-26762",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-23",
-      "url": "https://cube001.atlassian.net/browse/INC-26762"
-    },
-    {
-      "key": "INC-26761",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26761"
-    },
-    {
-      "key": "INC-26760",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26760"
-    },
-    {
-      "key": "INC-26759",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26759"
-    },
-    {
-      "key": "INC-26758",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26758"
-    },
-    {
-      "key": "INC-26757",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-23",
-      "url": "https://cube001.atlassian.net/browse/INC-26757"
-    },
-    {
-      "key": "INC-26756",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26756"
-    },
-    {
-      "key": "INC-26755",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26755"
-    },
-    {
-      "key": "INC-26754",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26754"
-    },
-    {
-      "key": "INC-26753",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26753"
-    },
-    {
-      "key": "INC-26752",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26752"
-    },
-    {
-      "key": "INC-26751",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26751"
-    },
-    {
-      "key": "INC-26750",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26750"
-    },
-    {
-      "key": "INC-26749",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26749"
-    },
-    {
-      "key": "INC-26748",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26748"
-    },
-    {
-      "key": "INC-26747",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26747"
-    },
-    {
-      "key": "INC-26746",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 1.0 for 5 minutes on 'API error rate %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26746"
-    },
-    {
-      "key": "INC-26745",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26745"
-    },
-    {
-      "key": "INC-26744",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26744"
-    },
-    {
-      "key": "INC-26743",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "Storage",
-        "Utilization",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26743"
-    },
-    {
-      "key": "INC-26742",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD2PBI01 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26742"
-    },
-    {
-      "key": "INC-26741",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26741"
-    },
-    {
-      "key": "INC-26740",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 3.0 for 2 minutes on '[D5] Functions - Container restart spike'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26740"
-    },
-    {
-      "key": "INC-26739",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26739"
-    },
-    {
-      "key": "INC-26738",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26738"
-    },
-    {
-      "key": "INC-26737",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26737"
-    },
-    {
-      "key": "INC-26736",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26736"
-    },
-    {
-      "key": "INC-26735",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26735"
-    },
-    {
-      "key": "INC-26734",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26734"
     }
   ]
 }
