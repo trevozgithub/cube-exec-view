@@ -1,7 +1,223 @@
 {
-  "updated": "2026-12-22T12:11:14.541200Z",
-  "total": 4323,
+  "updated": "2026-12-22T19:21:30.261881Z",
+  "total": 4304,
   "items": [
+    {
+      "key": "INC-31042",
+      "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 3.0 for 2 minutes on '[D5] Functions - Container restart spike'",
+      "status": "In Progress",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts",
+        "NewRelic",
+        "PROD"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31042"
+    },
+    {
+      "key": "INC-31041",
+      "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 3.0 for 2 minutes on '[D5] Functions - Container restart spike'",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31041"
+    },
+    {
+      "key": "INC-31040",
+      "summary": "P3 - Oden - PROD - Prime Insurance Co: Public API policyholder paging errors and missing producers after migration - Case# 00018349",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "ODEN",
+        "PROD"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31040"
+    },
+    {
+      "key": "INC-31039",
+      "summary": "P3 - PROD - CUBE RM Slow to publish RegBook Updates",
+      "status": "In Progress",
+      "assignee": "Abheeth Kotelawala",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts",
+        "PROD",
+        "RM"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31039"
+    },
+    {
+      "key": "INC-31038",
+      "summary": "P3- ODEN - PROD - Case# 00017426 | Allrisk",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts",
+        "ODEN",
+        "PROD"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31038"
+    },
+    {
+      "key": "INC-31037",
+      "summary": "P3 - Oden - PROD - GenStar Insurance Services, LLC: Notice stays \"Processing\" after Create Notice until refresh, then opens on Policyholder - Case# 00018301",
+      "status": "In Progress",
+      "assignee": "Nazir Ahmed",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "ODEN",
+        "PROD"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31037"
+    },
+    {
+      "key": "INC-31036",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31036"
+    },
+    {
+      "key": "INC-31035",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31035"
+    },
+    {
+      "key": "INC-31034",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "Earl Francisco",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31034"
+    },
+    {
+      "key": "INC-31033",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31033"
+    },
+    {
+      "key": "INC-31032",
+      "summary": "P3 - Oden - PROD - Cincinnati Financial Corp: Customer asks whether access to the users and groups management APIs can be extended to their company (identity governance) - Case# 00018338",
+      "status": "Completed",
+      "assignee": "David Paterson",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "ODEN",
+        "PROD"
+      ],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31032"
+    },
+    {
+      "key": "INC-31031",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "In Progress",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31031"
+    },
+    {
+      "key": "INC-31030",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31030"
+    },
+    {
+      "key": "INC-31029",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31029"
+    },
+    {
+      "key": "INC-31028",
+      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
+      "status": "In Progress",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31028"
+    },
+    {
+      "key": "INC-31027",
+      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
+      "status": "Actioned",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://cube001.atlassian.net/browse/INC-31027"
+    },
     {
       "key": "INC-31026",
       "summary": "CRITICAL - regconnect-prod-worker-29947440 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
@@ -55,11 +271,13 @@
     {
       "key": "INC-31022",
       "summary": "PROBLEM: Base - CPU is CRITICAL on host CUBEPROD2PBI01",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31022"
@@ -79,7 +297,7 @@
     {
       "key": "INC-31020",
       "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #76286",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -120,11 +338,13 @@
     {
       "key": "INC-31017",
       "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Mapper Throughput below 50 for 30mins",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31017"
@@ -240,11 +460,13 @@
     {
       "key": "INC-31007",
       "summary": "Blocking job running on DRPSQLPROD01",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Anushka Hewage",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-31007"
@@ -343,8 +565,8 @@
     {
       "key": "INC-30999",
       "summary": "-PROD-Barclays-Repeated CUBE Outages Impacting BAU",
-      "status": "To Do",
-      "assignee": "Unassigned",
+      "status": "In Progress",
+      "assignee": "Balraj Jagpal",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
@@ -367,7 +589,7 @@
     {
       "key": "INC-30997",
       "summary": "CRITICAL - Enterprise - PROD - RegBook Migration sync failed (1 hour)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Zyra Nicolas",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -422,11 +644,13 @@
     {
       "key": "INC-30993",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - SYSTRAN V9 Services Health query result is > 0.0 for 30 minutes on 'SYSTRAN V9 Services Health - Synthetic failure'",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Zyra Nicolas",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-22",
       "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30993"
@@ -610,7 +834,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30978"
     },
     {
@@ -3009,7 +3233,7 @@
     {
       "key": "INC-30783",
       "summary": "CRITICAL - Debezium connector task failed on PROD stateful AKS",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Justin Andrei Magbuhat",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -3018,7 +3242,7 @@
         "PROD"
       ],
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30783"
     },
     {
@@ -3374,7 +3598,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30755"
     },
     {
@@ -3403,7 +3627,7 @@
         "PROD"
       ],
       "created": "2026-12-18",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30753"
     },
     {
@@ -3878,13 +4102,15 @@
     {
       "key": "INC-30714",
       "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29959920-g98n2 query result is > 0.0 for 2 minutes on '[A2] Stateless - Pod failed or OOMKilled'",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Nicole Tan-Flores",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-18",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30714"
     },
     {
@@ -6373,7 +6599,7 @@
         "PROD"
       ],
       "created": "2026-12-15",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30512"
     },
     {
@@ -6439,7 +6665,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-15",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30507"
     },
     {
@@ -8061,7 +8287,7 @@
         "PROD"
       ],
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-30378"
     },
     {
@@ -18151,7 +18377,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-08",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-29579"
     },
     {
@@ -18374,7 +18600,7 @@
     {
       "key": "INC-29561",
       "summary": "P2 - Oden - PROD - SSO sends Nationwide users to the wrong account, can't log in - Case# 00017851 / 00017449",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Oleksii Trubkin",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -18383,7 +18609,7 @@
         "PROD"
       ],
       "created": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-29561"
     },
     {
@@ -35944,7 +36170,7 @@
     {
       "key": "INC-28149",
       "summary": "P3 - ODEN - PROD - ARCH INSURANCE GROUP Latency Issues - Case# 00017773",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Dadabasha Shaik",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -35953,7 +36179,7 @@
         "PROD"
       ],
       "created": "2026-12-01",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-28149"
     },
     {
@@ -49938,7 +50164,7 @@
     {
       "key": "INC-27039",
       "summary": "P2- ODEN - PROD -  Allrisk - Case# 00017426 ",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Dadabasha Shaik",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -49947,7 +50173,7 @@
         "PROD"
       ],
       "created": "2026-11-24",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-27039"
     },
     {
@@ -51783,7 +52009,7 @@
     {
       "key": "INC-26892",
       "summary": "P2 - ODEN - PROD - Accident Fund Holdings, Inc. | Case# 00017595",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nazir Ahmed",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -51791,7 +52017,7 @@
         "24x7"
       ],
       "created": "2026-11-23",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "url": "https://cube001.atlassian.net/browse/INC-26892"
     },
     {
@@ -53787,435 +54013,6 @@
       "created": "2026-11-22",
       "updated": "2026-11-22",
       "url": "https://cube001.atlassian.net/browse/INC-26734"
-    },
-    {
-      "key": "INC-26733",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26733"
-    },
-    {
-      "key": "INC-26732",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26732"
-    },
-    {
-      "key": "INC-26731",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26731"
-    },
-    {
-      "key": "INC-26730",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26730"
-    },
-    {
-      "key": "INC-26729",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26729"
-    },
-    {
-      "key": "INC-26728",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26728"
-    },
-    {
-      "key": "INC-26727",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26727"
-    },
-    {
-      "key": "INC-26726",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26726"
-    },
-    {
-      "key": "INC-26725",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26725"
-    },
-    {
-      "key": "INC-26724",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26724"
-    },
-    {
-      "key": "INC-26723",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26723"
-    },
-    {
-      "key": "INC-26722",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26722"
-    },
-    {
-      "key": "INC-26721",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26721"
-    },
-    {
-      "key": "INC-26720",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26720"
-    },
-    {
-      "key": "INC-26719",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26719"
-    },
-    {
-      "key": "INC-26718",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26718"
-    },
-    {
-      "key": "INC-26717",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26717"
-    },
-    {
-      "key": "INC-26716",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26716"
-    },
-    {
-      "key": "INC-26715",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26715"
-    },
-    {
-      "key": "INC-26714",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26714"
-    },
-    {
-      "key": "INC-26713",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26713"
-    },
-    {
-      "key": "INC-26712",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26712"
-    },
-    {
-      "key": "INC-26711",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Completed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26711"
-    },
-    {
-      "key": "INC-26710",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Completed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26710"
-    },
-    {
-      "key": "INC-26709",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Actioned",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26709"
-    },
-    {
-      "key": "INC-26708",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Actioned",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26708"
-    },
-    {
-      "key": "INC-26707",
-      "summary": "CRITICAL - ENTERPRISE - UAT - enterprise-uat-elasticinsightupdater-uks query result is > 5.0 for 5 minutes on 'Service error-rate breach'",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26707"
-    },
-    {
-      "key": "INC-26706",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26706"
-    },
-    {
-      "key": "INC-26705",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26705"
-    },
-    {
-      "key": "INC-26704",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26704"
-    },
-    {
-      "key": "INC-26703",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26703"
-    },
-    {
-      "key": "INC-26702",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26702"
-    },
-    {
-      "key": "INC-26701",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Completed",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "RegBook",
-        "UAT",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-22",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26701"
-    },
-    {
-      "key": "INC-26700",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Actioned",
-      "assignee": "Michael Angelo Dorio",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26700"
-    },
-    {
-      "key": "INC-26699",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-22",
-      "updated": "2026-11-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26699"
     }
   ]
 }
