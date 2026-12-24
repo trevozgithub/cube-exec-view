@@ -1,12 +1,113 @@
 {
-  "updated": "2026-12-24T10:58:14.660657Z",
-  "total": 4173,
+  "updated": "2026-12-24T17:38:20.463001Z",
+  "total": 4145,
   "items": [
+    {
+      "key": "INC-31150",
+      "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29968800-dccv7 query result is > 0.0 for 2 minutes on '[A2] Stateless - Pod failed or OOMKilled'",
+      "status": "In Progress",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31150"
+    },
+    {
+      "key": "INC-31149",
+      "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29968800-dccv7 query result is > 0.0 for 2 minutes on '[A2] Stateless - Pod failed or OOMKilled'",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31149"
+    },
+    {
+      "key": "INC-31148",
+      "summary": "N/A -  { issueTitle }}",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31148"
+    },
+    {
+      "key": "INC-31147",
+      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 5.0 for 10 minutes on 'API latency p95 (s)'",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31147"
+    },
+    {
+      "key": "INC-31145",
+      "summary": "Oden - PROD - Sample ticket --- TEST ---",
+      "status": "Closed",
+      "assignee": "Nicole Tan-Flores",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [
+        "itsm-incident",
+        "itsm-portal"
+      ],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31145"
+    },
+    {
+      "key": "INC-31144",
+      "summary": "Test-Ticket",
+      "status": "Completed",
+      "assignee": "Andrei Item",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31144"
+    },
+    {
+      "key": "INC-31143",
+      "summary": "P3 - Intel - PROD - Westpac Banking Corporation Users De-Linked From Intel Subscription - Case 00018367",
+      "status": "In Progress",
+      "assignee": "Sandeep Multani",
+      "priority": "P1",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31143"
+    },
+    {
+      "key": "INC-31142",
+      "summary": "CRITICAL - regconnect-prod-worker-29947440 query result is > 0.0 for 2 minutes on 'RegConnect-Prod - Worker CronJob failed pods'",
+      "status": "Closed",
+      "assignee": "Silver Dangeros",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31142"
+    },
     {
       "key": "INC-31141",
       "summary": "Customer account login from new South African ISP",
-      "status": "To Do",
-      "assignee": "Unassigned",
+      "status": "In Progress",
+      "assignee": "Muhim Hussen",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
@@ -146,11 +247,13 @@
     {
       "key": "INC-31131",
       "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Nicole Tan-Flores",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-24",
       "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-31131"
@@ -196,11 +299,16 @@
     {
       "key": "INC-31127",
       "summary": "CRITICAL - CONTENT PIPELINE - PROD - SYSTRAN V9 Services Health query result is > 0.0 for 30 minutes on 'SYSTRAN V9 Services Health - Synthetic failure'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Justin Andrei Magbuhat",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7",
+        "Alerts",
+        "PROD",
+        "Systran"
+      ],
       "created": "2026-12-24",
       "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-31127"
@@ -220,11 +328,16 @@
     {
       "key": "INC-31125",
       "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "To Do",
-      "assignee": "Johnmar Carlos Wabe",
+      "status": "In Progress",
+      "assignee": "Phil Oakes",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7",
+        "Alerts",
+        "Intel",
+        "PROD"
+      ],
       "created": "2026-12-24",
       "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-31125"
@@ -1290,7 +1403,7 @@
         "PROD"
       ],
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-31040"
     },
     {
@@ -4902,7 +5015,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-18",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-30752"
     },
     {
@@ -5809,13 +5922,15 @@
     {
       "key": "INC-30679",
       "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Justin Andrei Magbuhat",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-18",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-30679"
     },
     {
@@ -19656,7 +19771,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-08",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-29579"
     },
     {
@@ -30503,7 +30618,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-04",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-28703"
     },
     {
@@ -31212,7 +31327,7 @@
         "PROD"
       ],
       "created": "2026-12-03",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-28647"
     },
     {
@@ -51954,452 +52069,6 @@
       "created": "2026-11-24",
       "updated": "2026-11-24",
       "url": "https://cube001.atlassian.net/browse/INC-27000"
-    },
-    {
-      "key": "INC-26999",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26999"
-    },
-    {
-      "key": "INC-26998",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26998"
-    },
-    {
-      "key": "INC-26997",
-      "summary": "Device-code sign-in and new device registration from HostPapa IPs",
-      "status": "Completed",
-      "assignee": "Muhim Hussen",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-12-08",
-      "url": "https://cube001.atlassian.net/browse/INC-26997"
-    },
-    {
-      "key": "INC-26996",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26996"
-    },
-    {
-      "key": "INC-26995",
-      "summary": "Device-code sign-in and new device registration from HostPapa IPs",
-      "status": "Actioned",
-      "assignee": "ServiceDesk",
-      "priority": "P1",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26995"
-    },
-    {
-      "key": "INC-26994",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26994"
-    },
-    {
-      "key": "INC-26993",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26993"
-    },
-    {
-      "key": "INC-26992",
-      "summary": "Valid AWS access key exposed in GitHub repository",
-      "status": "In Progress",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "SECURITY_INCIDENT",
-        "alerts",
-        "eSentire_Alert"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-12-22",
-      "url": "https://cube001.atlassian.net/browse/INC-26992"
-    },
-    {
-      "key": "INC-26991",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Follow/GetLibraryUpdates/{query}' > 4000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26991"
-    },
-    {
-      "key": "INC-26990",
-      "summary": "Valid AWS access key exposed in GitHub repository",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26990"
-    },
-    {
-      "key": "INC-26989",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26989"
-    },
-    {
-      "key": "INC-26988",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26988"
-    },
-    {
-      "key": "INC-26987",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26987"
-    },
-    {
-      "key": "INC-26986",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76151",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26986"
-    },
-    {
-      "key": "INC-26985",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26985"
-    },
-    {
-      "key": "INC-26984",
-      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26984"
-    },
-    {
-      "key": "INC-26983",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26983"
-    },
-    {
-      "key": "INC-26982",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26982"
-    },
-    {
-      "key": "INC-26981",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26981"
-    },
-    {
-      "key": "INC-26980",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76143",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26980"
-    },
-    {
-      "key": "INC-26979",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76143",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26979"
-    },
-    {
-      "key": "INC-26978",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 10.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26978"
-    },
-    {
-      "key": "INC-26977",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26977"
-    },
-    {
-      "key": "INC-26976",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26976"
-    },
-    {
-      "key": "INC-26975",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26975"
-    },
-    {
-      "key": "INC-26974",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26974"
-    },
-    {
-      "key": "INC-26973",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26973"
-    },
-    {
-      "key": "INC-26972",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26972"
-    },
-    {
-      "key": "INC-26971",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26971"
-    },
-    {
-      "key": "INC-26970",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26970"
-    },
-    {
-      "key": "INC-26969",
-      "summary": "AWS IAM admin user identity checks from EKS egress",
-      "status": "Completed",
-      "assignee": "Muhim Hussen",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26969"
-    },
-    {
-      "key": "INC-26968",
-      "summary": "AWS IAM admin user identity checks from EKS egress",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26968"
-    },
-    {
-      "key": "INC-26967",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26967"
-    },
-    {
-      "key": "INC-26966",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Completed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-26966"
-    },
-    {
-      "key": "INC-26965",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Closed",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26965"
-    },
-    {
-      "key": "INC-26964",
-      "summary": "CRITICAL - PRDSM - EiC: Enterprise (Cloud) PROD - ElasticInsightIngester Elasticsearch - enterprise-prod-elasticinsightingester-uks",
-      "status": "Actioned",
-      "assignee": "Andrei Item",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-26964"
     }
   ]
 }
