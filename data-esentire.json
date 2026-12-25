@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-24T22:11:43.989922Z",
-  "total": 4109,
+  "updated": "2026-12-25T02:36:36.442488Z",
+  "total": 4097,
   "items": [
+    {
+      "key": "INC-31171",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31171"
+    },
+    {
+      "key": "INC-31170",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31170"
+    },
+    {
+      "key": "INC-31169",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31169"
+    },
+    {
+      "key": "INC-31168",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31168"
+    },
+    {
+      "key": "INC-31167",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "In Progress",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31167"
+    },
+    {
+      "key": "INC-31166",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Actioned",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31166"
+    },
+    {
+      "key": "INC-31165",
+      "summary": "P3-PROD - VMW SRM | Replication Error on  CUBEPROD1SQL05 and CUBEPROD1SQL04",
+      "status": "To Do",
+      "assignee": "Dan Palmer",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://cube001.atlassian.net/browse/INC-31165"
+    },
     {
       "key": "INC-31164",
       "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
@@ -17,11 +101,13 @@
     {
       "key": "INC-31163",
       "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Validation Throughput below 50 for 30mins",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-24",
       "updated": "2026-12-24",
       "url": "https://cube001.atlassian.net/browse/INC-31163"
@@ -7452,7 +7538,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-16",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "url": "https://cube001.atlassian.net/browse/INC-30570"
     },
     {
@@ -51357,249 +51443,6 @@
       "created": "2026-11-25",
       "updated": "2026-11-25",
       "url": "https://cube001.atlassian.net/browse/INC-27069"
-    },
-    {
-      "key": "INC-27068",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27068"
-    },
-    {
-      "key": "INC-27067",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27067"
-    },
-    {
-      "key": "INC-27066",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27066"
-    },
-    {
-      "key": "INC-27065",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27065"
-    },
-    {
-      "key": "INC-27064",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27064"
-    },
-    {
-      "key": "INC-27063",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Completed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27063"
-    },
-    {
-      "key": "INC-27062",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Actioned",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27062"
-    },
-    {
-      "key": "INC-27061",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27061"
-    },
-    {
-      "key": "INC-27060",
-      "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "NewRelic"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-29",
-      "url": "https://cube001.atlassian.net/browse/INC-27060"
-    },
-    {
-      "key": "INC-27059",
-      "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27059"
-    },
-    {
-      "key": "INC-27058",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27058"
-    },
-    {
-      "key": "INC-27057",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27057"
-    },
-    {
-      "key": "INC-27056",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27056"
-    },
-    {
-      "key": "INC-27055",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27055"
-    },
-    {
-      "key": "INC-27054",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27054"
-    },
-    {
-      "key": "INC-27053",
-      "summary": "Test Reporting & Analytics run insights for run: PROD Consumer Application Monitoring #73669",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27053"
-    },
-    {
-      "key": "INC-27052",
-      "summary": "P3 - ODEN - PROD - STAR INSURANCE CO | Case# 00017634",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27052"
-    },
-    {
-      "key": "INC-27051",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration sync failed (1 hour)",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "PROD",
-        "regbook"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-24",
-      "url": "https://cube001.atlassian.net/browse/INC-27051"
-    },
-    {
-      "key": "INC-27050",
-      "summary": "P3 - ODEN - PROD - Granwest Insurance Company | Case# 00017612",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-24",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27050"
     }
   ]
 }
