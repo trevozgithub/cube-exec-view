@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-25T21:41:42.059782Z",
-  "total": 4022,
+  "updated": "2026-12-26T01:49:18.693120Z",
+  "total": 4006,
   "items": [
+    {
+      "key": "INC-31202",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'insight-analysis-update-queue'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31202"
+    },
+    {
+      "key": "INC-31201",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'regflow-creation-events'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31201"
+    },
+    {
+      "key": "INC-31200",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31200"
+    },
+    {
+      "key": "INC-31199",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31199"
+    },
+    {
+      "key": "INC-31198",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "To Do",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31198"
+    },
+    {
+      "key": "INC-31197",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Actioned",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31197"
+    },
+    {
+      "key": "INC-31196",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://cube001.atlassian.net/browse/INC-31196"
+    },
+    {
+      "key": "INC-31195",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31195"
+    },
+    {
+      "key": "INC-31194",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Closed",
+      "assignee": "Zyra Nicolas",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://cube001.atlassian.net/browse/INC-31194"
+    },
     {
       "key": "INC-31193",
       "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29970420-p9mqz query result is >= 1.0 for 5 minutes on '[A3] Stateless - Pods not ready'",
@@ -35,7 +143,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-25",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "url": "https://cube001.atlassian.net/browse/INC-31191"
     },
     {
@@ -626,14 +734,16 @@
     },
     {
       "key": "INC-31143",
-      "summary": "P3 - Intel - PROD - Westpac Banking Corporation Users De-Linked From Intel Subscription - Case 00018367",
-      "status": "In Progress",
+      "summary": "P1 - Intel - PROD - Westpac Banking Corporation Users De-Linked From Intel Subscription - Case 00018367",
+      "status": "Completed",
       "assignee": "Sandeep Multani",
       "priority": "P1",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "url": "https://cube001.atlassian.net/browse/INC-31143"
     },
     {
@@ -17847,7 +17957,7 @@
     {
       "key": "INC-29771",
       "summary": "P2 - ODEN - PROD - ALLRISK - Case# 00017426",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "David Paterson",
       "priority": "P2",
       "issuetype": "Service Incident",
@@ -17856,7 +17966,7 @@
         "PROD"
       ],
       "created": "2026-12-10",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "url": "https://cube001.atlassian.net/browse/INC-29771"
     },
     {
@@ -41475,7 +41585,7 @@
     {
       "key": "INC-27883",
       "summary": "P1 - Enterprise - PROD - Significant slowdown on RegPlatform",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Earl Francisco",
       "priority": "P1",
       "issuetype": "Service Incident",
@@ -41486,7 +41596,7 @@
         "PROD"
       ],
       "created": "2026-11-30",
-      "updated": "2026-12-21",
+      "updated": "2026-12-26",
       "url": "https://cube001.atlassian.net/browse/INC-27883"
     },
     {
@@ -50178,325 +50288,6 @@
       "created": "2026-11-26",
       "updated": "2026-11-26",
       "url": "https://cube001.atlassian.net/browse/INC-27191"
-    },
-    {
-      "key": "INC-27190",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Justin Andrei Magbuhat",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27190"
-    },
-    {
-      "key": "INC-27189",
-      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Text Translations below 50 for 30mins",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "Pipeline-Content"
-      ],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27189"
-    },
-    {
-      "key": "INC-27188",
-      "summary": "CRITICAL - Enterprise - critical - PRDSM - Insight Pipeline Text Translations below 50 for 30mins",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27188"
-    },
-    {
-      "key": "INC-27187",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27187"
-    },
-    {
-      "key": "INC-27186",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27186"
-    },
-    {
-      "key": "INC-27185",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27185"
-    },
-    {
-      "key": "INC-27184",
-      "summary": "[NR] editorial-tools-api-uat query result is > 10.0 for 10 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27184"
-    },
-    {
-      "key": "INC-27183",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27183"
-    },
-    {
-      "key": "INC-27182",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27182"
-    },
-    {
-      "key": "INC-27181",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27181"
-    },
-    {
-      "key": "INC-27180",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27180"
-    },
-    {
-      "key": "INC-27179",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27179"
-    },
-    {
-      "key": "INC-27178",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27178"
-    },
-    {
-      "key": "INC-27177",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27177"
-    },
-    {
-      "key": "INC-27176",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27176"
-    },
-    {
-      "key": "INC-27175",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27175"
-    },
-    {
-      "key": "INC-27174",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27174"
-    },
-    {
-      "key": "INC-27173",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Johnmar Carlos Wabe",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27173"
-    },
-    {
-      "key": "INC-27172",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'API latency p95 (s)'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27172"
-    },
-    {
-      "key": "INC-27171",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Intel"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27171"
-    },
-    {
-      "key": "INC-27170",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Intel",
-        "PROD"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-11-26",
-      "url": "https://cube001.atlassian.net/browse/INC-27170"
-    },
-    {
-      "key": "INC-27169",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27169"
-    },
-    {
-      "key": "INC-27168",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-25",
-      "updated": "2026-11-25",
-      "url": "https://cube001.atlassian.net/browse/INC-27168"
-    },
-    {
-      "key": "INC-27167",
-      "summary": "SJPPROD-CS5 - No connection to VR Server: Unknown",
-      "status": "Completed",
-      "assignee": "Mayur Patel",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-12-22",
-      "url": "https://cube001.atlassian.net/browse/INC-27167"
-    },
-    {
-      "key": "INC-27166",
-      "summary": "P3 - ODEN - PROD - Can't log in, no email option for MFA - Case# 00017688",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "Alerts",
-        "ODEN",
-        "PROD"
-      ],
-      "created": "2026-11-25",
-      "updated": "2026-12-19",
-      "url": "https://cube001.atlassian.net/browse/INC-27166"
     }
   ]
 }
