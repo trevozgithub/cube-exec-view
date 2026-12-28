@@ -1,7 +1,143 @@
 {
-  "updated": "2026-12-27T23:45:32.082890Z",
-  "total": 3792,
+  "updated": "2026-12-28T03:26:31.225622Z",
+  "total": 3796,
   "items": [
+    {
+      "key": "INC-31308",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'relationship-notifications'",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31308"
+    },
+    {
+      "key": "INC-31307",
+      "summary": "Pending Clarification from Engineering team",
+      "status": "To Do",
+      "assignee": "Unassigned",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31307"
+    },
+    {
+      "key": "INC-31306",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "To Do",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31306"
+    },
+    {
+      "key": "INC-31305",
+      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
+      "status": "Actioned",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31305"
+    },
+    {
+      "key": "INC-31304",
+      "summary": "Intel Prod Content Ingestion Service logging errors",
+      "status": "Closed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31304"
+    },
+    {
+      "key": "INC-31303",
+      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31303"
+    },
+    {
+      "key": "INC-31302",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Completed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31302"
+    },
+    {
+      "key": "INC-31301",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Actioned",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31301"
+    },
+    {
+      "key": "INC-31300",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Completed",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31300"
+    },
+    {
+      "key": "INC-31299",
+      "summary": "CRITICAL - Signal lost for 30 minutes on 'Enterprise - PROD - No Elasticsearch calls reported (ingester prod)'",
+      "status": "Actioned",
+      "assignee": "Justin Andrei Magbuhat",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31299"
+    },
+    {
+      "key": "INC-31298",
+      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://cube001.atlassian.net/browse/INC-31298"
+    },
     {
       "key": "INC-31297",
       "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #79339",
@@ -17,19 +153,19 @@
     {
       "key": "INC-31296",
       "summary": "CRITICAL - Enterprise -  piuattranslate-be-0100000F - Storage Utilisation > 80% for 30 Minutes",
-      "status": "To Do",
+      "status": "In Progress",
       "assignee": "Justin Andrei Magbuhat",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31296"
     },
     {
       "key": "INC-31295",
       "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Glenn Ticong",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -38,7 +174,7 @@
         "NewRelic"
       ],
       "created": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31295"
     },
     {
@@ -104,13 +240,15 @@
     {
       "key": "INC-31289",
       "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #79336",
-      "status": "To Do",
+      "status": "Completed",
       "assignee": "Justin Andrei Magbuhat",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31289"
     },
     {
@@ -242,7 +380,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31278"
     },
     {
@@ -1751,7 +1889,7 @@
     {
       "key": "INC-31160",
       "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29968980-k9nt2 query result is > 1.0 for 5 minutes on '[A3] Stateful - Pods not ready'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -1761,7 +1899,7 @@
         "newrelic"
       ],
       "created": "2026-12-24",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31160"
     },
     {
@@ -1831,13 +1969,15 @@
     {
       "key": "INC-31154",
       "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29968970-ss6d9 query result is < 30.0 for 2 minutes on '[C2] Debezium - Running pod count dropped'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-24",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31154"
     },
     {
@@ -1881,13 +2021,15 @@
     {
       "key": "INC-31150",
       "summary": "CRITICAL - ENTERPRISE - PROD - dacw-reginsights-ingest-29968800-dccv7 query result is > 0.0 for 2 minutes on '[A2] Stateless - Pod failed or OOMKilled'",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "LJ Rendal",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-24",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "url": "https://cube001.atlassian.net/browse/INC-31150"
     },
     {
@@ -47519,92 +47661,6 @@
       "created": "2026-11-28",
       "updated": "2026-11-28",
       "url": "https://cube001.atlassian.net/browse/INC-27507"
-    },
-    {
-      "key": "INC-27506",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27506"
-    },
-    {
-      "key": "INC-27505",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-ctinsmqz1-40827246-vmss000000 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27505"
-    },
-    {
-      "key": "INC-27504",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27504"
-    },
-    {
-      "key": "INC-27503",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 2.0 for 5 minutes on 'UI API call failure %'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27503"
-    },
-    {
-      "key": "INC-27502",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27502"
-    },
-    {
-      "key": "INC-27501",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27501"
-    },
-    {
-      "key": "INC-27500",
-      "summary": "SQL Server Alert System: 'RegInsight Pipeline Monitoring' occurred on \\\\CUBEPROD1SQL04",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-28",
-      "updated": "2026-11-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27500"
     }
   ]
 }
