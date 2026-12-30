@@ -1,15 +1,379 @@
 {
-  "updated": "2026-12-30T16:34:21.854134Z",
-  "total": 3514,
+  "updated": "2026-12-30T22:27:20.009731Z",
+  "total": 3474,
   "items": [
+    {
+      "key": "INC-31445",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "To Do",
+      "assignee": "Unassigned",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31445"
+    },
+    {
+      "key": "INC-31444",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "To Do",
+      "assignee": "Unassigned",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31444"
+    },
+    {
+      "key": "INC-31443",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31443"
+    },
+    {
+      "key": "INC-31442",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Glenn Ticong",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31442"
+    },
+    {
+      "key": "INC-31441",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31441"
+    },
+    {
+      "key": "INC-31440",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31440"
+    },
+    {
+      "key": "INC-31439",
+      "summary": "Leaked IAM access key used for S3 data theft",
+      "status": "In Progress",
+      "assignee": "Shravan Avula",
+      "priority": "P1",
+      "issuetype": "Service Incident",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31439"
+    },
+    {
+      "key": "INC-31438",
+      "summary": "Leaked IAM access key used for S3 data theft",
+      "status": "Actioned",
+      "assignee": "ServiceDesk",
+      "priority": "P1",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31438"
+    },
+    {
+      "key": "INC-31437",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31437"
+    },
+    {
+      "key": "INC-31436",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31436"
+    },
+    {
+      "key": "INC-31435",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31435"
+    },
+    {
+      "key": "INC-31434",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31434"
+    },
+    {
+      "key": "INC-31433",
+      "summary": "CRITICAL - CONTENT PIPELINE - PROD - Active Messages . Average > 2000.0 for at least 60 minutes on 'cai-prod-ocr-engine'",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31433"
+    },
+    {
+      "key": "INC-31432",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31432"
+    },
+    {
+      "key": "INC-31431",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31431"
+    },
+    {
+      "key": "INC-31430",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31430"
+    },
+    {
+      "key": "INC-31429",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31429"
+    },
+    {
+      "key": "INC-31428",
+      "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 1.0 for 2 minutes on '[D5] Functions - Container restart spike'",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31428"
+    },
+    {
+      "key": "INC-31427",
+      "summary": "CRITICAL - Enterprise - SJP-CLIENT02 - CPU Utilisation > 90% for 30 Minutes",
+      "status": "Completed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31427"
+    },
+    {
+      "key": "INC-31426",
+      "summary": "CRITICAL - Enterprise - SJP-CLIENT02 - CPU Utilisation > 90% for 30 Minutes",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31426"
+    },
+    {
+      "key": "INC-31425",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31425"
+    },
+    {
+      "key": "INC-31424",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31424"
+    },
+    {
+      "key": "INC-31423",
+      "summary": "CRITICAL - Editorial Tools - PROD - API latency p95 (s)",
+      "status": "Completed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts",
+        "Editorial-Tools",
+        "NewRelic",
+        "PROD"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31423"
+    },
+    {
+      "key": "INC-31422",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31422"
+    },
+    {
+      "key": "INC-31421",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31421"
+    },
+    {
+      "key": "INC-31420",
+      "summary": "CRITICAL - Editorial Tools - PROD - API latency p95 (s)",
+      "status": "Actioned",
+      "assignee": "LJ Rendal",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31420"
+    },
+    {
+      "key": "INC-31419",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "In Progress",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Service Incident",
+      "labels": [
+        "24x7",
+        "Alerts",
+        "Azure",
+        "Opsview",
+        "PROD"
+      ],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31419"
+    },
+    {
+      "key": "INC-31418",
+      "summary": "PROBLEM: Microsoft SQL - Server Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Closed",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31418"
+    },
+    {
+      "key": "INC-31417",
+      "summary": "PROBLEM: Microsoft SQL - DB Agent Service is CRITICAL on host CUBEAZPRD1SQL02",
+      "status": "Actioned",
+      "assignee": "Raemon Dela Pena",
+      "priority": "P3",
+      "issuetype": "Alert",
+      "labels": [],
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://cube001.atlassian.net/browse/INC-31417"
+    },
     {
       "key": "INC-31416",
       "summary": "User-reported D&B data notification email with unconfirmed links",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Muhim Hussen",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7"
+      ],
       "created": "2026-12-30",
       "updated": "2026-12-30",
       "url": "https://cube001.atlassian.net/browse/INC-31416"
@@ -55,9 +419,9 @@
     {
       "key": "INC-31412",
       "summary": "P2 - ODEN - PROD - Case# 00017426 | Allrisk",
-      "status": "To Do",
-      "assignee": "Unassigned",
-      "priority": "P3",
+      "status": "In Progress",
+      "assignee": "Supriya Panmand",
+      "priority": "P2",
       "issuetype": "Service Incident",
       "labels": [
         "ODEN",
@@ -70,11 +434,17 @@
     {
       "key": "INC-31411",
       "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Michael Angelo Dorio",
       "priority": "P3",
       "issuetype": "Service Incident",
-      "labels": [],
+      "labels": [
+        "24x7",
+        "Alerts",
+        "NewRelic",
+        "RegBook",
+        "UAT"
+      ],
       "created": "2026-12-30",
       "updated": "2026-12-30",
       "url": "https://cube001.atlassian.net/browse/INC-31411"
@@ -94,7 +464,7 @@
     {
       "key": "INC-31409",
       "summary": "CRITICAL - Enterprise - PROD - RegBook Migration sync failed (1 hour)",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "Andrei Item",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -3946,7 +4316,7 @@
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "url": "https://cube001.atlassian.net/browse/INC-31106"
     },
     {
@@ -5323,12 +5693,12 @@
       "key": "INC-30999",
       "summary": "P3-PROD-Barclays-Repeated CUBE Outages Impacting BAU",
       "status": "In Progress",
-      "assignee": "Unassigned",
+      "assignee": "Maksym Lazorenko",
       "priority": "P3",
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-22",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "url": "https://cube001.atlassian.net/browse/INC-30999"
     },
     {
@@ -11336,7 +11706,7 @@
     {
       "key": "INC-30514",
       "summary": "P3 - Oden - PROD - Paragon Insurance Holdings LLC: Invite email links to Intel instead of Oden, user sees \"You don't have access to this product\" - Case# 00018144",
-      "status": "In Progress",
+      "status": "Completed",
       "assignee": "David Paterson",
       "priority": "P3",
       "issuetype": "Service Incident",
@@ -23166,14 +23536,14 @@
     },
     {
       "key": "INC-29579",
-      "summary": "P3 - ODEN - PROD - ARCH INSURANCE GROUP | Case# 00017946",
+      "summary": "P2 - ODEN - PROD - ARCH INSURANCE GROUP | Case# 00017946",
       "status": "In Progress",
       "assignee": "David Paterson",
       "priority": "P2",
       "issuetype": "Service Incident",
       "labels": [],
       "created": "2026-12-08",
-      "updated": "2026-12-24",
+      "updated": "2026-12-30",
       "url": "https://cube001.atlassian.net/browse/INC-29579"
     },
     {
@@ -43278,891 +43648,6 @@
       "created": "2026-11-30",
       "updated": "2026-11-30",
       "url": "https://cube001.atlassian.net/browse/INC-27965"
-    },
-    {
-      "key": "INC-27964",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27964"
-    },
-    {
-      "key": "INC-27963",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27963"
-    },
-    {
-      "key": "INC-27962",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Completed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27962"
-    },
-    {
-      "key": "INC-27961",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76755",
-      "status": "Closed",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27961"
-    },
-    {
-      "key": "INC-27960",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Actioned",
-      "assignee": "Glenn Ticong",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27960"
-    },
-    {
-      "key": "INC-27959",
-      "summary": "P3 - ODEN - PROD - Octave Services LLC| Case# 00017746",
-      "status": "In Progress",
-      "assignee": "David Paterson",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "ODEN",
-        "PROD"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-28",
-      "url": "https://cube001.atlassian.net/browse/INC-27959"
-    },
-    {
-      "key": "INC-27958",
-      "summary": "CRITICAL - Enterprise - PROD -  P1 - RegInsight Migration syncs are failing (2 hours+)",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P1",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27958"
-    },
-    {
-      "key": "INC-27957",
-      "summary": "CRITICAL - Enterprise - UAT - P1 - RegInsight Migration syncs are failing (2 hours+)",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P1",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27957"
-    },
-    {
-      "key": "INC-27956",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27956"
-    },
-    {
-      "key": "INC-27955",
-      "summary": "CRITICAL - Enterprise - PROD -  P1 - RegInsight Migration syncs are failing (2 hours+)",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27955"
-    },
-    {
-      "key": "INC-27954",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76754",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27954"
-    },
-    {
-      "key": "INC-27953",
-      "summary": "CRITICAL - Enterprise - UAT - P1 - RegInsight Migration syncs are failing (2 hours+)",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27953"
-    },
-    {
-      "key": "INC-27952",
-      "summary": "P3 - ODEN - PROD - ARCH INSURANCE GROUP | Case# 00017742",
-      "status": "Completed",
-      "assignee": "David Paterson",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-23",
-      "url": "https://cube001.atlassian.net/browse/INC-27952"
-    },
-    {
-      "key": "INC-27951",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76753",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7",
-        "UAT"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27951"
-    },
-    {
-      "key": "INC-27950",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Completed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27950"
-    },
-    {
-      "key": "INC-27949",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76753",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27949"
-    },
-    {
-      "key": "INC-27948",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27948"
-    },
-    {
-      "key": "INC-27947",
-      "summary": "CRITICAL - ENTERPRISE - UAT - Signal lost for 15 minutes on 'EiC UAT: Insight publish stopped (CustomerInsightRelEventFunction)'",
-      "status": "Actioned",
-      "assignee": "Zyra Nicolas",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27947"
-    },
-    {
-      "key": "INC-27946",
-      "summary": "CRITICAL - Enterprise -  - K8s Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Ser Jan Aldreach Perez",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-03",
-      "url": "https://cube001.atlassian.net/browse/INC-27946"
-    },
-    {
-      "key": "INC-27945",
-      "summary": "Test Reporting & Analytics run insights for run: UAT Consumer Application Monitoring #76752",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27945"
-    },
-    {
-      "key": "INC-27944",
-      "summary": "CRITICAL - Enterprise -  - K8s Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27944"
-    },
-    {
-      "key": "INC-27943",
-      "summary": "P2 - ODEN - Berkley Custom - PROD - Incorrect notice issue date after migration, all show 11/27/26 - Case# 00017747",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P2",
-      "issuetype": "Service Incident",
-      "labels": [
-        "ODEN",
-        "PROD"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-19",
-      "url": "https://cube001.atlassian.net/browse/INC-27943"
-    },
-    {
-      "key": "INC-27942",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27942"
-    },
-    {
-      "key": "INC-27941",
-      "summary": "CRITICAL - Enterprise - UAT - RegBook Migration sync failed (1 hour)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27941"
-    },
-    {
-      "key": "INC-27940",
-      "summary": "CRITICAL - Enterprise - PROD - RegBook Migration sync failed (1 hour)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27940"
-    },
-    {
-      "key": "INC-27939",
-      "summary": "CRITICAL - Enterprise - critical - PROD - Error 500 in RegInsightsSearch",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "PROD",
-        "RegInsight",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-02",
-      "url": "https://cube001.atlassian.net/browse/INC-27939"
-    },
-    {
-      "key": "INC-27938",
-      "summary": "CRITICAL - Enterprise - critical - PROD - Error 500 in RegInsightsSearch",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27938"
-    },
-    {
-      "key": "INC-27937",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL05 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Mayur Patel",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27937"
-    },
-    {
-      "key": "INC-27936",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27936"
-    },
-    {
-      "key": "INC-27935",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL11 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27935"
-    },
-    {
-      "key": "INC-27934",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL12 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27934"
-    },
-    {
-      "key": "INC-27933",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL04 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Mayur Patel",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27933"
-    },
-    {
-      "key": "INC-27932",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27932"
-    },
-    {
-      "key": "INC-27931",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL03 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27931"
-    },
-    {
-      "key": "INC-27930",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL11 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27930"
-    },
-    {
-      "key": "INC-27929",
-      "summary": "CRITICAL - Enterprise -  CUBEDMIIS - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27929"
-    },
-    {
-      "key": "INC-27928",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL12 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27928"
-    },
-    {
-      "key": "INC-27927",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL05 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27927"
-    },
-    {
-      "key": "INC-27926",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL04 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27926"
-    },
-    {
-      "key": "INC-27925",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL10 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Completed",
-      "assignee": "Mayur Patel",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "url": "https://cube001.atlassian.net/browse/INC-27925"
-    },
-    {
-      "key": "INC-27924",
-      "summary": "CRITICAL - rest-connector-topic query result is > 5.0 for 10 minutes on 'RegConnect-Prod - ASB Dead Letter (Topic)'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27924"
-    },
-    {
-      "key": "INC-27923",
-      "summary": "CRITICAL - Enterprise -  CUBEPROD1SQL10 - Storage Utilisation > 80% for 30 Minutes",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27923"
-    },
-    {
-      "key": "INC-27922",
-      "summary": "CRITICAL - ENTERPRISE - PROD - dbz-cron-29934400-flwjm query result is > 1.0 for 5 minutes on '[A3] Stateful - Pods not ready'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27922"
-    },
-    {
-      "key": "INC-27921",
-      "summary": "CRITICAL - ENTERPRISE - PROD - gcp-pubsub-kafkaconnect-connect query result is > 3.0 for 2 minutes on '[C4] Debezium - gcp-pubsub restarts'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27921"
-    },
-    {
-      "key": "INC-27920",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27920"
-    },
-    {
-      "key": "INC-27919",
-      "summary": "CRITICAL - ENTERPRISE - PROD - regauditupdater-function query result is > 1.0 for 2 minutes on '[D5] Functions - Container restart spike'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27919"
-    },
-    {
-      "key": "INC-27918",
-      "summary": "CRITICAL - ENTERPRISE - PROD - debezium-kafkaconnect-connect-0 query result is < 20.0 for 2 minutes on '[C2] Debezium - Running pod count dropped'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27918"
-    },
-    {
-      "key": "INC-27917",
-      "summary": "CRITICAL - CLOUD - PROD - k8s:shared-prod-uksouth-aks:node:aks-intel01-55088272-vmss000086 query result is > 90.0 for 5 minutes on 'Node allocatable cpu utilization is high'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27917"
-    },
-    {
-      "key": "INC-27916",
-      "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "Completed",
-      "assignee": "Phil Oakes",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Intel",
-        "PROD",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-02",
-      "url": "https://cube001.atlassian.net/browse/INC-27916"
-    },
-    {
-      "key": "INC-27915",
-      "summary": "CRITICAL - Editorial Tools - PROD - editorial-tools-api-prod query result is > 1.0 for 5 minutes on 'API error rate %'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27915"
-    },
-    {
-      "key": "INC-27914",
-      "summary": "N/A -  { issueTitle }}",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27914"
-    },
-    {
-      "key": "INC-27913",
-      "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27913"
-    },
-    {
-      "key": "INC-27912",
-      "summary": "P3 - ODEN - PROD - Missing Elements on the Header - ARCH INSURANCE GROUP - Case# 00017733",
-      "status": "Completed",
-      "assignee": "Nazir Ahmed",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-12-29",
-      "url": "https://cube001.atlassian.net/browse/INC-27912"
-    },
-    {
-      "key": "INC-27911",
-      "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27911"
-    },
-    {
-      "key": "INC-27910",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27910"
-    },
-    {
-      "key": "INC-27909",
-      "summary": "CRITICAL - Enterprise - PROD - P1 - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27909"
-    },
-    {
-      "key": "INC-27908",
-      "summary": "Successful sign-in from new country Bulgaria on unregistered device",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "SECURITY_INCIDENT",
-        "eSentire_Alert"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27908"
-    },
-    {
-      "key": "INC-27907",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27907"
-    },
-    {
-      "key": "INC-27906",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Comments/Get/{query}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27906"
-    },
-    {
-      "key": "INC-27905",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/ContentQuery/GetAll/{queryParameters}/{pagination}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27905"
-    },
-    {
-      "key": "INC-27904",
-      "summary": "CRITICAL - INTEL - PROD - 'WebTransaction/MVC/Content/Get/{id}/{customerId}/{documentType},{keywords}' > 1000ms",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27904"
-    },
-    {
-      "key": "INC-27903",
-      "summary": "CRITICAL - ENTERPRISE - PROD - dacw-ingest-smoke-hhccm query result is > 0.0 for 2 minutes on '[A2] Stateless - Pod failed or OOMKilled'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27903"
-    },
-    {
-      "key": "INC-27902",
-      "summary": "Successful sign-in from new country Bulgaria on unregistered device",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27902"
-    },
-    {
-      "key": "INC-27901",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27901"
-    },
-    {
-      "key": "INC-27900",
-      "summary": "CRITICAL - Enterprise - PROD - P1 - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Completed",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "24x7"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27900"
-    },
-    {
-      "key": "INC-27899",
-      "summary": "CRITICAL - Enterprise - PROD - P1 - RegBook Migration syncs are failing (2 hours+)",
-      "status": "Actioned",
-      "assignee": "Earl Francisco",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27899"
-    },
-    {
-      "key": "INC-27898",
-      "summary": "CRITICAL - ENTERPRISE - PROD - elasticinsightupdater-function query result is > 0.0 for 2 minutes on '[D4] Functions - Deployment unavailable'",
-      "status": "Closed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27898"
-    },
-    {
-      "key": "INC-27897",
-      "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "Completed",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Service Incident",
-      "labels": [
-        "Intel",
-        "PROD",
-        "alerts",
-        "newrelic"
-      ],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27897"
-    },
-    {
-      "key": "INC-27896",
-      "summary": "Intel Prod Content Ingestion Service logging errors",
-      "status": "Actioned",
-      "assignee": "Nicole Tan-Flores",
-      "priority": "P3",
-      "issuetype": "Alert",
-      "labels": [],
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "url": "https://cube001.atlassian.net/browse/INC-27896"
     }
   ]
 }
